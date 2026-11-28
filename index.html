@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>政見驗證器｜2024 總統與 2022 六都</title>
+  <style>
+    :root{color-scheme:light;--bg:#f6f3eb;--card:#fffdf8;--ink:#252e29;--muted:#515b55;--line:#d9d8cb;--top:#283330;--accent:#cbe1ad;--blue:#35584e}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Microsoft JhengHei",system-ui,sans-serif}
+    .wrap{max-width:1100px;width:calc(100% - 48px);margin:auto}header{background:var(--top);color:var(--card);border-bottom:6px solid #b5c795}
+    .mast{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid #62716a;gap:12px}.mast strong{letter-spacing:.07em}.mast a{color:#e2e9da}
+    .hero{padding:37px 0 34px;display:grid;grid-template-columns:1fr minmax(330px,1fr);gap:24px;align-items:end}
+    p,h1,h2,h3{margin:0}h1{font-size:clamp(34px,6vw,61px);line-height:1.12;letter-spacing:.015em}.subtitle{margin-top:9px;color:#e0e6df}
+    .choose{display:grid;gap:5px;font-size:13px;font-weight:700}.note{font-size:14px;color:var(--muted)}
+    input,select,button{font:inherit}input,select{width:100%;height:44px;border:1px solid #a6aaa0;border-radius:5px;background:var(--card);padding:5px 9px;color:var(--ink)}
+    main{padding:29px 0 45px}.profile{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:12px}.profile h2{font-size:29px}
+    .rates{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.rate{background:var(--card);border:1px solid var(--line);padding:13px 15px;border-radius:7px}
+    .rate strong{display:block;font-size:33px;line-height:1.28}.rate small{color:var(--muted)}.score-note{margin:10px 0 24px}
+    .filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin:10px 0}.result-count{margin:7px 0 7px}.list{display:grid;gap:8px}
+    .item{background:var(--card);border:1px solid var(--line);border-radius:7px}.item summary{cursor:pointer;padding:13px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;list-style:none}
+    summary::-webkit-details-marker{display:none}summary::marker{content:""}.item summary>*{min-width:0}.tag{font-size:12px;color:var(--muted);display:block}.title{font-size:17px;font-weight:750}
+    .status{display:inline-block;border-radius:20px;padding:4px 10px;background:#eae8df;font-size:13px;font-weight:700;white-space:nowrap}.ok{background:#dfeadb;color:#21523b}.part,.dis{background:#f5e8c9;color:#72501a}.no{background:#f2ded6;color:#853e2c}.prog{background:#dbe8ea;color:#2c5664}
+    .body{padding:14px 17px 17px;border-top:1px solid var(--line)}.body h3{font-size:15px;margin:8px 0 3px}.body p{font-size:15px}.body ul{background:#f7eee0;padding:10px 13px 10px 32px;border-radius:4px;margin:5px 0 10px}.body li+li{margin-top:5px}
+    .sources{display:flex;gap:4px 15px;flex-wrap:wrap;font-size:13px}.method{padding-top:22px;margin-top:28px;border-top:1px solid var(--line)}.method p{margin-top:7px}a{color:var(--blue);text-underline-offset:3px}a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #976027;outline-offset:3px}
+    @media(max-width:680px){.wrap{width:calc(100% - 24px)}.hero{grid-template-columns:1fr;padding:23px 0;gap:16px}.filters{grid-template-columns:1fr 1fr}.filters label:first-child{grid-column:1/-1}.rates{gap:6px}.rate{padding:9px 8px;font-size:13px}.rate strong{font-size:26px}.profile{align-items:start;flex-direction:column}.item summary{padding:10px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="mast"><strong>政見驗證器</strong><a href="#method">評分與查核方法</a></div>
+  <div class="hero">
+    <div><h1>政見逐項查核</h1><p class="subtitle">2024 總統與 2022 六都｜查核日期 2026/11/28</p></div>
+    <label class="choose">當選人<select id="person"></select></label>
+  </div>
+</div></header>
+<main class="wrap">
+  <section aria-label="本批查核成績">
+    <div class="profile"><div><h2 id="name"></h2><p id="term" class="note"></p></div><div id="primary" class="sources"></div></div>
+    <div class="rates" id="rates"></div>
+    <p class="note score-note" id="scope"></p>
+  </section>
+  <section aria-label="政見清單">
+    <h2>政見與證據</h2>
+    <div class="filters">
+      <label class="choose">搜尋<input type="search" id="query" placeholder="例如：社會住宅、捷運、長照"></label>
+      <label class="choose">狀態<select id="status"><option value="">全部狀態</option></select></label>
+      <label class="choose">來源分級<select id="origin"><option value="">全部來源</option><option value="自提">自提政見</option><option value="口頭">受訪口頭</option><option value="待查">出處待查</option></select></label>
+    </div>
+    <p id="count" class="note result-count" role="status"></p>
+    <div id="items" class="list"></div>
+  </section>
+  <section id="method" class="method">
+    <h2>評分與查核方法</h2>
+    <p>各政見等權。已達成 1 分，部分達成與有爭議各 0.5 分，進行中 0.25 分，未達成 0 分。無法評估排除於分母。本批分數可反映目前收錄的承諾，完整政見仍待盤點與結算。</p>
+    <p>每條保留承諾內容、執行結果、複查問題及來源。有前任政府已實施的措施，另算排除後的成績。前任開工而本任首次通車等，依承諾的交付階段記錄。</p>
+    <p>第一批來源以中選會公報、選前政見發表、訪談、政府施政與議會文件為主。少數原始選前書面附件、預算逐項資料、可比對的獨立來源仍待補。資料狀態與時間詳見各項政見。</p>
+  </section>
+</main>
+<script src="data.js"></script>
+<script>
+  const statusInfo = {ok:["已達成",1],part:["部分達成",.5],dis:["有爭議",.5],prog:["進行中",.25],no:["未達成",0],na:["無法評估",null]};
+  const byId = id => document.getElementById(id);
+  const safe = value => String(value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+  const cite = (source,label) => '<a target="_blank" rel="noopener noreferrer" href="'+safe(source.url)+'">'+safe(label || source.label)+' ↗</a>';
+  const scopeList = [["本批全部",()=>true],["只計自提",item=>item.ps==="自提"],["排除已先行實施",item=>!item.pre]];
+
+  function compute(items) {
+    const scored = items.filter(item => statusInfo[item.s][1] !== null);
+    return {value:scored.reduce((sum,item)=>sum+statusInfo[item.s][1],0),total:scored.length,unrated:items.length-scored.length};
+  }
+
+  function rateBox(label,items) {
+    const score = compute(items);
+    const rate = score.total ? new Intl.NumberFormat("zh-TW",{style:"percent",maximumFractionDigits:1}).format(score.value/score.total) : "—";
+    return '<div class="rate"><span>'+safe(label)+'</span><strong>'+rate+'</strong><small>'+score.value+' 分／'+score.total+' 項計分</small></div>';
+  }
+
+  function readPerson() { return people.find(person=>person.id===byId("person").value) || people[0]; }
+
+  function renderItems() {
+    const person = readPerson();
+    const q = byId("query").value.trim().toLocaleLowerCase("zh-TW");
+    const s = byId("status").value;
+    const origin = byId("origin").value;
+    const matches = person.items.filter(item=>(!s || s===item.s) && (!origin || origin===item.ps) &&
+      [item.cat,item.title,item.promise,item.result,...item.con].join(" ").toLocaleLowerCase("zh-TW").includes(q));
+    byId("count").textContent="顯示 "+matches.length+"／"+person.items.length+" 項";
+    byId("items").innerHTML=matches.map(item=>
+      '<details class="item"><summary><span><span class="tag">'+safe(item.cat+"｜"+item.ps+(item.pre?"｜已先行實施":""))+
+      '</span><span class="title">'+safe(item.title)+'</span></span><span class="status '+safe(item.s)+'">'+safe(statusInfo[item.s][0])+
+      '</span></summary><div class="body"><h3>競選承諾</h3><p>'+safe(item.promise)+'</p><h3>任內查得結果</h3><p>'+safe(item.result)+
+      '</p><h3>反方檢驗與複查</h3><ul>'+item.con.map(c=>'<li>'+safe(c)+'</li>').join("")+'</ul><div class="sources">'+
+      item.src.map(source=>cite(source)).join("")+'</div></div></details>'
+    ).join("") || "<p>找不到符合條件的政見。</p>";
+  }
+
+  function renderPerson() {
+    const person=readPerson();
+    byId("name").textContent=person.region+"　"+person.name;
+    byId("term").textContent=person.office+"｜"+person.term;
+    byId("primary").innerHTML=cite(person.bulletin,"官方選舉公報")+cite(person.discovery,"外部政見索引");
+    byId("rates").innerHTML=scopeList.map(([label,predicate])=>rateBox(label,person.items.filter(predicate))).join("");
+    const {unrated}=compute(person.items);
+    byId("scope").textContent=person.note+" 查得 "+person.items.length+" 項，"+unrated+" 項無法評估。官方自評 "+(person.official===null?"尚無同口徑數值。":person.official);
+    renderItems();
+  }
+
+  for (const person of people) byId("person").add(new Option(person.e+"｜"+person.region+"・"+person.name,person.id));
+  for (const [id,[label]] of Object.entries(statusInfo)) byId("status").add(new Option(label,id));
+  byId("person").addEventListener("change",renderPerson);
+  byId("query").addEventListener("input",renderItems);
+  byId("status").addEventListener("change",renderItems);
+  byId("origin").addEventListener("change",renderItems);
+  renderPerson();
+</script>
+</body>
+</html>
