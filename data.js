@@ -7,7 +7,7 @@ const people = [
     "region": "全國",
     "party": "民主進步黨",
     "term": "2024-05-20 至 2028-05-20",
-    "note": "目前分數依本批已收錄政見計算。",
+    "note": "此分數僅反映首批 10 項政見的查核結果。",
     "official": null,
     "bulletin": {
       "label": "第16任總統選舉公報",
@@ -17,19 +17,57 @@ const people = [
       "label": "賴清德 - 政見總覽｜READr 政商人物資料庫",
       "url": "https://2024election.readr.tw/politics/226"
     },
+    "campaign": {
+      "title": "國家希望工程｜競選政見",
+      "summary": "賴清德、蕭美琴競選團隊於 2023 年 12 月 28 日在 taiwan2024.tw/policies 發布 19 篇政見。原官網全文目前無法確認可讀，以下是已核對的部分發表資料。",
+      "sources": [
+        {
+          "label": "總綱｜完整致詞",
+          "url": "https://www.youtube.com/watch?v=ALIJklLl3Qk"
+        },
+        {
+          "label": "0–22 歲投資未來世代｜完整致詞",
+          "url": "https://www.youtube.com/watch?v=5T4vb_TALGo"
+        },
+        {
+          "label": "健康台灣、樂齡幸福社會｜發表會紀錄",
+          "url": "https://www.dpp.org.tw/media/contents/10385"
+        },
+        {
+          "label": "創新經濟、智慧國家｜完整致詞",
+          "url": "https://www.youtube.com/watch?v=N--Jj1y8QgQ"
+        },
+        {
+          "label": "淨零轉型、永續台灣｜完整致詞",
+          "url": "https://www.youtube.com/watch?v=dAgJxznqvxs"
+        },
+        {
+          "label": "公義社會、溫暖台灣｜完整致詞",
+          "url": "https://www.youtube.com/watch?v=hj0XJDjr5O4"
+        },
+        {
+          "label": "競選總部公布 19 篇政見｜中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202312280115.aspx"
+        }
+      ]
+    },
     "items": [
       {
         "cat": "醫療",
         "title": "4 年布建 100 處社區心理衛生中心",
-        "promise": "2024 政見提出四年內布建 100 處。",
+        "promise": "2023 年 10 月 24 日《國家希望工程》第七場發表會提出，2028 年完成建置 100 處社區心理衛生中心。",
         "result": "衛福部 2026/10/30 地圖為 77 處，22 縣市均有據點。",
         "s": "prog",
         "ps": "自提",
         "pre": false,
         "con": [
-          "77 處能否判為完成？【複查：不成立，全國累計距承諾總量仍差 23 處；原承諾起算日以 2024/5/20 上任日計，期末另核對實際運作數。】"
+          "77 處能否判為完成？【複查：不成立，全國累計距承諾總量仍差 23 處；競選發表會標示目標年為 2028 年，期末需核對實際運作數。】"
         ],
         "src": [
+          {
+            "label": "2023/10/24 國家希望工程第七場發表會｜中央社紀錄",
+            "url": "https://www.cna.com.tw/news/aipl/202310240139.aspx"
+          },
           {
             "label": "第16任總統選舉公報",
             "url": "https://bulletin.cec.gov.tw/01選舉公報/01總統副總統/113年第16任總統副總統.pdf"
