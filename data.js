@@ -238,6 +238,40 @@ const people = [
   },
   {
     "id": "taipei",
+    "campaign": {
+      "title": "2022 競選政見｜蔣萬安",
+      "summary": "競選期間提出育兒、長照、交通與文化等政見。已收錄選舉公報、候選人提供的政策資料及競選發表紀錄；「你＋臺北，就是無限」競選官網原址 tpewanan.com/policy.html 的全文仍待補齊。",
+      "sources": [
+        {
+          "label": "候選人登載的政見全文｜中選會 2022 公報",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+        },
+        {
+          "label": "候選人提供的政策文件｜《報導者》保存",
+          "url": "https://docs.google.com/document/d/1D_2_j9EC3gJvtKdoabMV-YkpMBOV-oaHOis_vys7Ras/edit"
+        },
+        {
+          "label": "2022 競選文宣｜國家文化記憶庫",
+          "url": "https://tcmb.culture.tw/zh-tw/detail?id=733165&indexCode=Culture_Object"
+        },
+        {
+          "label": "育兒政見發表會｜中央社紀錄",
+          "url": "https://www.cna.com.tw/news/aipl/202208250082.aspx"
+        },
+        {
+          "label": "長照政見發表會｜中央社紀錄",
+          "url": "https://www.cna.com.tw/news/aipl/202209060108.aspx"
+        },
+        {
+          "label": "文化政見發表會｜自由時報紀錄",
+          "url": "https://election.ltn.com.tw/2022/news/breakingnews/4095611"
+        },
+        {
+          "label": "學校營養午餐政見及官網出處｜大享食育協會",
+          "url": "https://www.foodiedu.org/news/1684"
+        }
+      ]
+    },
     "e": "2022",
     "name": "蔣萬安",
     "office": "直轄市長",
@@ -655,6 +689,32 @@ const people = [
   },
   {
     "id": "newtaipei",
+    "campaign": {
+      "title": "2022 競選政見｜侯友宜",
+      "summary": "競選文宣以「安居樂業」為主軸，涵蓋托育與長照、宜居與韌性、人文永續、智慧科技。已收錄公報、文宣、候選人提供的政策資料和公辦政見會原始發言；完整競選官網或白皮書待取得。",
+      "sources": [
+        {
+          "label": "候選人登載的政見全文｜中選會 2022 公報",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+        },
+        {
+          "label": "「安居樂業」競選文宣｜國家文化記憶庫",
+          "url": "https://tcmb.culture.tw/zh-tw/detail?id=733219&indexCode=Culture_Object"
+        },
+        {
+          "label": "候選人提供的政策文件｜《報導者》保存",
+          "url": "https://docs.google.com/document/d/1zebJNhErYqS61Yd4rH4cTYsMGMZiNTjFm2_6LCnANhA/edit"
+        },
+        {
+          "label": "2022/11/14 公辦政見發表會｜公視完整紀錄",
+          "url": "https://news.pts.org.tw/live/24"
+        },
+        {
+          "label": "綠色交通政見與文件出處｜環境資訊中心",
+          "url": "https://e-info.org.tw/node/235484"
+        }
+      ]
+    },
     "e": "2022",
     "name": "侯友宜",
     "office": "直轄市長",
@@ -802,6 +862,36 @@ const people = [
   },
   {
     "id": "taoyuan",
+    "campaign": {
+      "title": "2022 競選政見｜張善政",
+      "summary": "競選提出「婦幼 6 善好」與「數位五策」等方案。已收錄公報、競選文宣、發表會資料及原政見網站入口。原站 policy.sango.tw 的各主題全文仍待逐篇核對。",
+      "sources": [
+        {
+          "label": "候選人登載的政見全文｜中選會 2022 公報",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+        },
+        {
+          "label": "張善政 2022 競選政見網站｜原址，全文待核對",
+          "url": "https://policy.sango.tw/"
+        },
+        {
+          "label": "2022 競選文宣｜國家文化記憶庫",
+          "url": "https://tcmb.culture.tw/zh-tw/detail?id=733238&indexCode=Culture_Object"
+        },
+        {
+          "label": "「婦幼 6 善好」競總發表會｜自由時報紀錄",
+          "url": "https://election.ltn.com.tw/2022/news/breakingnews/4087875"
+        },
+        {
+          "label": "「數位五策」發表與競辦圖卡｜INSIDE",
+          "url": "https://www.inside.com.tw/article/29589-"
+        },
+        {
+          "label": "2022/11/15 公辦政見發表會｜公視完整紀錄",
+          "url": "https://news.pts.org.tw/live/25"
+        }
+      ]
+    },
     "e": "2022",
     "name": "張善政",
     "office": "直轄市長",
@@ -953,6 +1043,32 @@ const people = [
   },
   {
     "id": "taichung",
+    "campaign": {
+      "title": "2022 競選政見｜盧秀燕",
+      "summary": "公報包含捷運藍線、社會住宅與臺中巨蛋等主張。已收錄公報、競選文宣、候選人提供的政策資料及本人政見發表影音；完整競選官網或白皮書待取得。",
+      "sources": [
+        {
+          "label": "候選人登載的政見全文｜中選會 2022 公報",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+        },
+        {
+          "label": "候選人提供的政策文件｜《報導者》保存",
+          "url": "https://docs.google.com/document/d/1T7RZK_bHWmDcZIDATyr4VkyFpdDyv1cjDcPJZQ94RKo/edit"
+        },
+        {
+          "label": "2022 競選文宣｜國家文化記憶庫",
+          "url": "https://tcmb.culture.tw/zh-tw/detail?id=733251&indexCode=Culture_Object"
+        },
+        {
+          "label": "盧秀燕本人政見發表｜公視影音",
+          "url": "https://news.pts.org.tw/video/1123"
+        },
+        {
+          "label": "2022/11/15 公辦政見發表會｜中央社紀錄",
+          "url": "https://www.cna.com.tw/news/aipl/202211150371.aspx"
+        }
+      ]
+    },
     "e": "2022",
     "name": "盧秀燕",
     "office": "直轄市長",
@@ -1104,6 +1220,32 @@ const people = [
   },
   {
     "id": "tainan",
+    "campaign": {
+      "title": "2022 競選政見｜黃偉哲",
+      "summary": "競選文宣提出宜居永續、全齡照顧、文化、交通均衡和產業等方向。已收錄公報、文宣與候選人發言原始錄影；2022 年完整競選官網或白皮書待取得。",
+      "sources": [
+        {
+          "label": "候選人登載的政見全文｜中選會 2022 公報",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+        },
+        {
+          "label": "2022 競選文宣｜國家文化記憶庫",
+          "url": "https://tcmb.culture.tw/zh-tw/detail?id=733253&indexCode=Culture_Object"
+        },
+        {
+          "label": "2022 公辦政見發表會第二場｜公視完整錄影",
+          "url": "https://news.pts.org.tw/video/1262"
+        },
+        {
+          "label": "全齡照顧政見｜台南新芽整理",
+          "url": "https://www.tnsprout.org/local-issue/election/2022-mayor-candidate-07/"
+        },
+        {
+          "label": "交通政見與競選團隊供稿註記｜READr 索引",
+          "url": "https://whoareyou.readr.tw/politics/detail/3946"
+        }
+      ]
+    },
     "e": "2022",
     "name": "黃偉哲",
     "office": "直轄市長",
@@ -1251,6 +1393,32 @@ const people = [
   },
   {
     "id": "kaohsiung",
+    "campaign": {
+      "title": "2022 競選政見｜陳其邁",
+      "summary": "競選期間提出「四大優先 PLUS」，涵蓋產業轉型、就業、交通和空污改善。已收錄公報、競選文宣、候選人自行發布的競選影音及公辦政見會；完整競選官網或白皮書待取得。",
+      "sources": [
+        {
+          "label": "候選人登載的政見全文｜中選會 2022 公報",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+        },
+        {
+          "label": "2022 競選文宣｜國家文化記憶庫",
+          "url": "https://tcmb.culture.tw/zh-tw/detail?id=733258&indexCode=Culture_Object"
+        },
+        {
+          "label": "陳其邁 2022 競選影片｜候選人頻道",
+          "url": "https://www.youtube.com/watch?v=cz2vXhSYdoM"
+        },
+        {
+          "label": "2022/11/12 公辦政見發表會｜公視完整紀錄",
+          "url": "https://news.pts.org.tw/live/23"
+        },
+        {
+          "label": "「四大優先 PLUS」｜華視競選政見整理",
+          "url": "https://news.cts.com.tw/cts/politics/202211/202211012104863.html"
+        }
+      ]
+    },
     "e": "2022",
     "name": "陳其邁",
     "office": "直轄市長",
