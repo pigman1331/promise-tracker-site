@@ -38,6 +38,11 @@
     <div class="profile"><div><h2 id="name"></h2><p id="term" class="note"></p></div><div id="primary" class="sources"></div></div>
     <div class="rates" id="rates"></div>
     <p class="note score-note" id="scope"></p>
+    <section id="campaign" hidden aria-labelledby="campaign-title">
+      <h3 id="campaign-title"></h3>
+      <p class="note" id="campaign-summary"></p>
+      <div class="sources" id="campaign-sources"></div>
+    </section>
   </section>
   <section aria-label="政見清單">
     <h2>政見與證據</h2>
@@ -99,6 +104,11 @@
     byId("name").textContent=person.region+"　"+person.name;
     byId("term").textContent=person.office+"｜"+person.term;
     byId("primary").innerHTML=cite(person.bulletin,"官方選舉公報")+cite(person.discovery,"外部政見索引");
+    const campaign = person.campaign;
+    byId("campaign").hidden = !campaign;
+    byId("campaign-title").textContent = campaign?.title ?? "";
+    byId("campaign-summary").textContent = campaign?.summary ?? "";
+    byId("campaign-sources").innerHTML = campaign ? campaign.sources.map(source=>cite(source)).join("") : "";
     byId("rates").innerHTML=scopeList.map(([label,predicate])=>rateBox(label,person.items.filter(predicate))).join("");
     const {unrated}=compute(person.items);
     byId("scope").textContent=person.note+" 查得 "+person.items.length+" 項，"+unrated+" 項無法評估。官方自評 "+(person.official===null?"尚無同口徑數值。":person.official);
