@@ -42,6 +42,11 @@
       <h3 id="campaign-title"></h3>
       <p class="note" id="campaign-summary"></p>
       <div class="sources" id="campaign-sources"></div>
+      <details id="campaign-inventory" hidden>
+        <summary id="campaign-inventory-title"></summary>
+        <p class="note">依選舉公報段落整理。每段可能包含多項措施，查核結果與計分範圍見下方政見清單。</p>
+        <div id="campaign-inventory-groups"></div>
+      </details>
     </section>
   </section>
   <section aria-label="政見清單">
@@ -109,9 +114,17 @@
     byId("campaign-title").textContent = campaign?.title ?? "";
     byId("campaign-summary").textContent = campaign?.summary ?? "";
     byId("campaign-sources").innerHTML = campaign ? campaign.sources.map(source=>cite(source)).join("") : "";
+    const inventory = campaign?.inventory ?? [];
+    byId("campaign-inventory").hidden = inventory.length === 0;
+    byId("campaign-inventory").open = false;
+    const inventoryCount = inventory.reduce((count, group) => count + group.items.length, 0);
+    byId("campaign-inventory-title").textContent = "查看公報政見摘要｜" + inventory.length + " 大主軸・" + inventoryCount + " 段";
+    byId("campaign-inventory-groups").innerHTML = inventory.map(group =>
+      "<h4>" + safe(group.title) + "</h4><ul>" + group.items.map(item => "<li>" + safe(item) + "</li>").join("") + "</ul>"
+    ).join("");
     byId("rates").innerHTML=scopeList.map(([label,predicate])=>rateBox(label,person.items.filter(predicate))).join("");
     const {unrated}=compute(person.items);
-    byId("scope").textContent=person.note+" 查得 "+person.items.length+" 項，"+unrated+" 項無法評估。官方自評 "+(person.official===null?"尚無同口徑數值。":person.official);
+    byId("scope").textContent=person.note+" 查得 "+person.items.length+" 項，其中 "+(person.items.length-unrated)+" 項計分、"+unrated+" 項無法評估。官方自評 "+(person.official===null?"尚無同口徑數值。":person.official);
     renderItems();
   }
 
