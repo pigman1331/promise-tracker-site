@@ -42,6 +42,12 @@
       <h3 id="campaign-title"></h3>
       <p class="note" id="campaign-summary"></p>
       <div class="sources" id="campaign-sources"></div>
+      <details id="additional-pledges" hidden>
+        <summary id="additional-pledges-title"></summary>
+        <p class="note">已核對競選出處，任內成效與反方複查待完成。</p>
+        <div id="additional-pledges-source" class="sources"></div>
+        <ol id="additional-pledges-list"></ol>
+      </details>
       <details id="campaign-inventory" hidden>
         <summary id="campaign-inventory-title"></summary>
         <p class="note">依選舉公報段落整理。每段可能包含多項措施，查核結果與計分範圍見下方政見清單。</p>
@@ -114,6 +120,16 @@
     byId("campaign-title").textContent = campaign?.title ?? "";
     byId("campaign-summary").textContent = campaign?.summary ?? "";
     byId("campaign-sources").innerHTML = campaign ? campaign.sources.map(source=>cite(source)).join("") : "";
+    const additionalPledges = campaign?.additionalPledges ?? [];
+    byId("additional-pledges").hidden = additionalPledges.length === 0;
+    byId("additional-pledges").open = false;
+    byId("additional-pledges-title").textContent = "加查找到的政見｜" + additionalPledges.length + " 項待驗證";
+    byId("additional-pledges-source").innerHTML = additionalPledges.length ? cite(person.bulletin, "2022 選舉公報原文") : "";
+    byId("additional-pledges-list").innerHTML = additionalPledges.map(pledge =>
+      "<li><strong>" + safe(pledge.title) + "</strong><br><small>公報位置 " + safe(pledge.section) +
+      "。待核對 " + safe(pledge.question) + "</small>" +
+      (pledge.evidence ? '<div class="sources">' + cite(pledge.evidence) + "</div>" : "") + "</li>"
+    ).join("");
     const inventory = campaign?.inventory ?? [];
     byId("campaign-inventory").hidden = inventory.length === 0;
     byId("campaign-inventory").open = false;
