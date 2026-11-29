@@ -169,8 +169,8 @@ const people = [
         "title": "私立大專每年減免學雜費 3.5 萬元",
         "promiseSrc": [
           {
-            "label": "2023/09/12｜「0–22 歲投資未來世代」發表會｜中央社紀錄",
-            "url": "https://www.cna.com.tw/news/aipl/202309120166.aspx"
+            "label": "2023/09/12｜「0–22 歲投資未來世代」發表會｜READr 逐字引述",
+            "url": "https://2024election.readr.tw/politics/detail/7913"
           }
         ],
         "promise": "調整私立大專學雜費補助，符合資格者每年減免 3.5 萬元。",
@@ -201,8 +201,8 @@ const people = [
         "title": "公私立高中職免學費",
         "promiseSrc": [
           {
-            "label": "2023/09/12｜「0–22 歲投資未來世代」發表會｜中央社紀錄",
-            "url": "https://www.cna.com.tw/news/aipl/202309120166.aspx"
+            "label": "2023/09/12｜「0–22 歲投資未來世代」發表會｜TVBS 紀錄",
+            "url": "https://news.tvbs.com.tw/politics/2239026"
           }
         ],
         "promise": "以教育平權措施推動高中職免學費。",
