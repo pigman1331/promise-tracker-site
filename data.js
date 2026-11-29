@@ -38,6 +38,10 @@ const people = [
           "url": "https://www.youtube.com/watch?v=N--Jj1y8QgQ"
         },
         {
+          "label": "文化永續、世界臺灣｜完整致詞",
+          "url": "https://www.youtube.com/watch?v=dhNHSSnD-Nw"
+        },
+        {
           "label": "淨零轉型、永續台灣｜完整致詞",
           "url": "https://www.youtube.com/watch?v=dAgJxznqvxs"
         },
@@ -55,6 +59,16 @@ const people = [
       {
         "cat": "醫療",
         "title": "4 年布建 100 處社區心理衛生中心",
+        "promiseSrc": [
+          {
+            "label": "2023/10/24｜第七場「公義社會、溫暖臺灣」｜賴清德完整致詞",
+            "url": "https://www.youtube.com/watch?v=hj0XJDjr5O4"
+          },
+          {
+            "label": "同場發表會｜中央社紀錄",
+            "url": "https://www.cna.com.tw/news/aipl/202310240139.aspx"
+          }
+        ],
         "promise": "2023 年 10 月 24 日《國家希望工程》第七場發表會提出，2028 年完成建置 100 處社區心理衛生中心。",
         "result": "衛福部 2026/10/30 地圖為 77 處，22 縣市均有據點。",
         "s": "prog",
@@ -89,6 +103,12 @@ const people = [
       {
         "cat": "醫療",
         "title": "百億癌症新藥基金",
+        "promiseSrc": [
+          {
+            "label": "2023/09/21｜第三場「健康臺灣、樂齡幸福社會」｜民進黨發布",
+            "url": "https://www.dpp.org.tw/media/contents/10385"
+          }
+        ],
         "promise": "設立百億元規模的癌症新藥基金，支持健保收載。",
         "result": "衛福部向立法院報告，2025 年公務預算挹注健保基金 50 億元作暫時性支付專款，2026 年再爭取 50 億元。",
         "s": "part",
@@ -115,6 +135,12 @@ const people = [
       {
         "cat": "長照",
         "title": "推動長照 3.0",
+        "promiseSrc": [
+          {
+            "label": "2023/09/21｜第三場「健康臺灣、樂齡幸福社會」｜民進黨發布",
+            "url": "https://www.dpp.org.tw/media/contents/10385"
+          }
+        ],
         "promise": "延續既有長照並推出長照 3.0。",
         "result": "行政院於 2025/12/31 核定十年計畫，2026 年起開始實施。",
         "s": "ok",
@@ -141,6 +167,12 @@ const people = [
       {
         "cat": "教育",
         "title": "私立大專每年減免學雜費 3.5 萬元",
+        "promiseSrc": [
+          {
+            "label": "2023/09/12｜「0–22 歲投資未來世代」發表會｜中央社紀錄",
+            "url": "https://www.cna.com.tw/news/aipl/202309120166.aspx"
+          }
+        ],
         "promise": "調整私立大專學雜費補助，符合資格者每年減免 3.5 萬元。",
         "result": "中央社記錄蔡政府 2024/2/1 上路，教育部 2026 年資料確認屆內仍辦理。",
         "s": "ok",
@@ -167,6 +199,12 @@ const people = [
       {
         "cat": "教育",
         "title": "公私立高中職免學費",
+        "promiseSrc": [
+          {
+            "label": "2023/09/12｜「0–22 歲投資未來世代」發表會｜中央社紀錄",
+            "url": "https://www.cna.com.tw/news/aipl/202309120166.aspx"
+          }
+        ],
         "promise": "以教育平權措施推動高中職免學費。",
         "result": "教育部自 112 學年度第二學期開始全面推動，現行有法定例外。",
         "s": "ok",
@@ -193,6 +231,12 @@ const people = [
       {
         "cat": "體育",
         "title": "成立體育暨運動發展專責部會",
+        "promiseSrc": [
+          {
+            "label": "2023/11/08｜賴清德發表八項體育政見｜中央社紀錄",
+            "url": "https://www.cna.com.tw/news/aipl/202311080314.aspx"
+          }
+        ],
         "promise": "成立專責的中央運動發展部會。",
         "result": "運動部於 2025/9/9 掛牌。",
         "s": "ok",
@@ -215,6 +259,12 @@ const people = [
       {
         "cat": "體育",
         "title": "運動發展預算達 200 億元",
+        "promiseSrc": [
+          {
+            "label": "2023/11/08｜賴清德發表八項體育政見｜中央社紀錄",
+            "url": "https://www.cna.com.tw/news/aipl/202311080314.aspx"
+          }
+        ],
         "promise": "提高體育發展的中央預算至 200 億元。",
         "result": "行政院稱 2026 年達 248 億元；現階段握有行政院口徑。",
         "s": "dis",
@@ -1775,6 +1825,16 @@ people[0].items.push(...[
   {
     "cat": "住宅",
     "title": "百萬租屋家戶支持",
+    "promiseSrc": [
+      {
+        "label": "2023/07/06｜賴清德發表居住三對策｜中央社紀錄",
+        "url": "https://www.cna.com.tw/news/aipl/202307060263.aspx"
+      },
+      {
+        "label": "2023/08/03｜本和安居社宅動土時說明三項數字｜央廣紀錄",
+        "url": "https://archive.tw.rti.org.tw/news/view/id/2175594"
+      }
+    ],
     "promise": "選前提出以直接興建社宅、包租代管及租金補貼合計覆蓋百萬戶，細項為 25 萬、25 萬、50 萬。",
     "result": "內政部公布自 2016 年以來三軌已協助超過 110 萬戶。較早的部會報告也列出三軌原配置。",
     "s": "dis",
@@ -1801,6 +1861,12 @@ people[0].items.push(...[
   {
     "cat": "住宅",
     "title": "以全國歸戶推動囤房稅",
+    "promiseSrc": [
+      {
+        "label": "2023/07/06｜賴清德發表居住三對策，提出全國歸戶｜中央社紀錄",
+        "url": "https://www.cna.com.tw/news/aipl/202307060263.aspx"
+      }
+    ],
     "promise": "選前提出推動囤房稅，以全國歸戶抑制炒作。",
     "result": "財政部記載 2024/1/3 修法公布，2024/7/1 施行，2025 年 5 月首次開徵。",
     "s": "ok",
@@ -1827,6 +1893,12 @@ people[0].items.push(...[
   {
     "cat": "育兒",
     "title": "推動 0–6 歲國家一起養 2.0",
+    "promiseSrc": [
+      {
+        "label": "2023/09/12｜「0–22 歲投資未來世代」發表會｜中央社紀錄",
+        "url": "https://www.cna.com.tw/news/aipl/202309120047.aspx"
+      }
+    ],
     "promise": "選前專訪提出將原有育兒政策升級至 2.0。",
     "result": "行政院與立法院資料顯示已推動 2.0，部分托育補助金額自 2024 年 1 月已調高，2026 年持續推動家庭支持措施。",
     "s": "ok",
