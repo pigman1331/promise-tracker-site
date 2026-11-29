@@ -3576,7 +3576,7 @@ const people = [
     "region": "新北市",
     "party": "中國國民黨",
     "term": "2014-12-25 至 2018-12-24",
-    "note": "任期查核進行中，分數依已查核的承諾計算。",
+    "note": "已查核目前定位的 8 項可檢核承諾，競選官網、文宣與發表會來源仍待比對。",
     "official": null,
     "bulletin": {
       "label": "2014 年新北市選舉公報｜第 3 號朱立倫",
@@ -3595,24 +3595,7 @@ const people = [
           "url": "https://web.cec.gov.tw/api/file/c0a208ba-888a-4b2b-8691-e7744c5918fa.pdf"
         }
       ],
-      "additionalPledges": [
-        {
-          "section": "連任社福政見",
-          "title": "設籍父母每胎補助 2 萬元",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://npost.tw/archives/11784"
-          }
-        },
-        {
-          "section": "連任社福政見",
-          "title": "推動超商幸福保衛站及社工協助",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://npost.tw/archives/11784"
-          }
-        }
-      ]
+      "additionalPledges": []
     },
     "items": [
       {
@@ -3793,6 +3776,70 @@ const people = [
           {
             "label": "新北市政府｜2014 年第二案動土",
             "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=201405140025&id=28&mcustomize=news_view.jsp&parentpath=0%2C6%2C27"
+          }
+        ]
+      },
+      {
+        "title": "設籍父母每胎補助 2 萬元",
+        "cat": "社福",
+        "s": "ok",
+        "ps": "自提",
+        "pre": true,
+        "promise": "2014 年連任社福政見提出符合設籍資格者每胎補助 2 萬元。選舉公報未列此數字。",
+        "result": "新北市 2011 年開辦每胎 2 萬元，2018 年主管決算記載任內續辦。",
+        "con": [
+          "2 萬元是不是連任後新增？【複查：不成立。民政局決算與當年中央社報導均記載首任已經開辦，後續延續。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11784"
+          }
+        ],
+        "src": [
+          {
+            "label": "新北市民政局｜2018 主管決算",
+            "url": "https://www.ca.ntpc.gov.tw/userfiles/1011000/files/%E6%96%B0%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E6%B0%91%E6%94%BF%E5%B1%80107%E5%B9%B4%E4%B8%BB%E7%AE%A1%E6%B1%BA%E7%AE%97.pdf"
+          },
+          {
+            "label": "新北市民政局｜歷年金額及 2022 年後級距",
+            "url": "https://www.ca.ntpc.gov.tw/userfiles/1011000/files/PDF%E5%BD%99%E6%95%B4.pdf"
+          },
+          {
+            "label": "中央社｜2012 年既有政策",
+            "url": "https://n.yam.com/Article/20120209220265"
+          }
+        ]
+      },
+      {
+        "title": "推動超商幸福保衛站及社工協助",
+        "cat": "社福",
+        "s": "ok",
+        "ps": "自提",
+        "pre": true,
+        "promise": "2014 年公報列舉結合超商提供急難兒童取餐的幸福保衛站。競選社福資料亦列後續輔導。",
+        "result": "新北市自 2013 年結合四大超商推動幸福保衛站，2018 年市政會議記錄可繼續取用餐點並轉介關懷。",
+        "con": [
+          "取餐是否要先取得弱勢證明？【複查：不成立。市政會議紀錄說明取餐免出示證件。仍缺完整個案清單，無法核對每宗轉介的後續輔導。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年新北市選舉公報｜第 3 號朱立倫",
+            "url": "https://web.cec.gov.tw/api/file/c0a208ba-888a-4b2b-8691-e7744c5918fa.pdf"
+          },
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11784"
+          }
+        ],
+        "src": [
+          {
+            "label": "新北市政府｜2018 年市政會議紀錄",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=201804120001&id=1999"
+          },
+          {
+            "label": "新北市政府｜2014 年開辦滿一年紀錄",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=201401140024&id=28"
           }
         ]
       }
