@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>政見驗證器｜2024 總統與 2022 六都</title>
+  <title>政見驗證器｜2024 總統與 2014、2018、2022 六都</title>
   <style>
     :root{color-scheme:light;--bg:#f6f3eb;--card:#fffdf8;--ink:#252e29;--muted:#515b55;--line:#d9d8cb;--top:#283330;--accent:#cbe1ad;--blue:#35584e}
     *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Microsoft JhengHei",system-ui,sans-serif}
@@ -29,7 +29,7 @@
 <header><div class="wrap">
   <div class="mast"><strong>政見驗證器</strong><a href="#method">評分與查核方法</a></div>
   <div class="hero">
-    <div><h1>政見逐項查核</h1><p class="subtitle">2024 總統與 2022 六都｜查核日期 2026/11/28</p></div>
+    <div><h1>政見逐項查核</h1><p class="subtitle">2024 總統與 2014、2018、2022 六都｜查核日期 2026/11/28</p></div>
     <label class="choose">當選人<select id="person"></select></label>
   </div>
 </div></header>
@@ -107,14 +107,14 @@
       '</span></summary><div class="body"><h3>競選承諾</h3><p>'+safe(item.promise)+'</p>'+ (item.promiseSrc?.length ? '<h3>競選承諾出處</h3><div class="sources">'+item.promiseSrc.map(source=>cite(source)).join("")+'</div>' : "") +'<h3>任內查得結果</h3><p>'+safe(item.result)+
       '</p><h3>反方檢驗與複查</h3><ul>'+item.con.map(c=>'<li>'+safe(c)+'</li>').join("")+'</ul><div class="sources">'+
       item.src.map(source=>cite(source)).join("")+'</div></div></details>'
-    ).join("") || "<p>找不到符合條件的政見。</p>";
+    ).join("") || (person.items.length ? "<p>找不到符合條件的政見。</p>" : "<p>任內實績待查證，請查看上方的競選政見。</p>");
   }
 
   function renderPerson() {
     const person=readPerson();
     byId("name").textContent=person.region+"　"+person.name;
     byId("term").textContent=person.office+"｜"+person.term;
-    byId("primary").innerHTML=cite(person.bulletin,"官方選舉公報")+cite(person.discovery,"外部政見索引");
+    byId("primary").innerHTML=cite(person.bulletin,"官方選舉公報")+cite(person.discovery, person.e==="2014" || person.e==="2018" ? "中選會當選人公告" : "外部政見索引");
     const campaign = person.campaign;
     byId("campaign").hidden = !campaign;
     byId("campaign-title").textContent = campaign?.title ?? "";
@@ -124,10 +124,11 @@
     byId("additional-pledges").hidden = additionalPledges.length === 0;
     byId("additional-pledges").open = false;
     byId("additional-pledges-title").textContent = "加查找到的政見｜" + additionalPledges.length + " 項待驗證";
-    byId("additional-pledges-source").innerHTML = additionalPledges.length ? cite(person.bulletin, "2022 選舉公報原文") : "";
+    byId("additional-pledges-source").innerHTML = additionalPledges.length ? cite(person.bulletin, person.e + " 選舉公報原文") : "";
     byId("additional-pledges-list").innerHTML = additionalPledges.map(pledge =>
       "<li><strong>" + safe(pledge.title) + "</strong><br><small>公報位置 " + safe(pledge.section) +
-      "。待核對 " + safe(pledge.question) + "</small>" +
+      (pledge.question ? "。待核對 " + safe(pledge.question) : "") + "</small>" +
+      (pledge.promiseSource ? '<div class="sources">' + cite(pledge.promiseSource) + "</div>" : "") +
       (pledge.evidence ? '<div class="sources">' + cite(pledge.evidence) + "</div>" : "") + "</li>"
     ).join("");
     const inventory = campaign?.inventory ?? [];
@@ -138,6 +139,7 @@
     byId("campaign-inventory-groups").innerHTML = inventory.map(group =>
       "<h4>" + safe(group.title) + "</h4><ul>" + group.items.map(item => "<li>" + safe(item) + "</li>").join("") + "</ul>"
     ).join("");
+    byId("rates").hidden=person.items.length === 0;
     byId("rates").innerHTML=scopeList.map(([label,predicate])=>rateBox(label,person.items.filter(predicate))).join("");
     const {unrated}=compute(person.items);
     byId("scope").textContent=person.note+" 查得 "+person.items.length+" 項，其中 "+(person.items.length-unrated)+" 項計分、"+unrated+" 項無法評估。官方自評 "+(person.official===null?"尚無同口徑數值。":person.official);
