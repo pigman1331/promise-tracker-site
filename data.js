@@ -19,8 +19,92 @@ const people = [
     },
     "campaign": {
       "title": "國家希望工程｜競選政見",
-      "summary": "賴清德、蕭美琴競選團隊於 2023 年 12 月 28 日在 taiwan2024.tw/policies 發布 19 篇政見。原官網全文目前無法確認可讀，以下是已核對的部分發表資料。",
+      "summary": "已從原競選官網存檔確認 19 篇政策篇目。下列引用提供原文存檔及可讀的發表版本。部分頁面與附件仍需取得，已查核項目列於下方。",
       "sources": [
+        {
+          "label": "原競選官網政策總目錄｜2024 年 1 月存檔",
+          "url": "https://web.archive.org/web/20240103162229/https://taiwan2024.tw/policies"
+        },
+        {
+          "label": "競選總部的主題導覽｜官網原文存檔",
+          "url": "https://web.archive.org/web/20240106095453/https://taiwan2024.tw/policies/22"
+        },
+        {
+          "label": "總綱與三大施政主軸｜競選官網存檔",
+          "url": "https://web.archive.org/web/20230927024304/https://taiwan2024.tw/policies/1"
+        },
+        {
+          "label": "0–22 歲投資未來世代｜競選官網存檔",
+          "url": "https://web.archive.org/web/20230927023223/https://taiwan2024.tw/policies/2"
+        },
+        {
+          "label": "健康臺灣、樂齡幸福社會｜競選官網存檔",
+          "url": "https://web.archive.org/web/20240106095456/https://taiwan2024.tw/policies/3"
+        },
+        {
+          "label": "創新經濟、智慧國家｜競選官網存檔",
+          "url": "https://web.archive.org/web/20240106095456/https://taiwan2024.tw/policies/4"
+        },
+        {
+          "label": "文化永續、世界臺灣｜競選官網存檔",
+          "url": "https://web.archive.org/web/20240106095458/https://taiwan2024.tw/policies/5"
+        },
+        {
+          "label": "淨零轉型、永續臺灣｜競選官網存檔",
+          "url": "https://web.archive.org/web/20231129051000/https://taiwan2024.tw/policies/6"
+        },
+        {
+          "label": "公義社會、溫暖臺灣｜競選官網存檔",
+          "url": "https://web.archive.org/web/20231129051003/https://taiwan2024.tw/policies/7"
+        },
+        {
+          "label": "體育扎根、全民運動｜競選官網存檔",
+          "url": "https://web.archive.org/web/20231201204232/https://taiwan2024.tw/policies/9"
+        },
+        {
+          "label": "民主和平、四大支柱｜競選官網存檔",
+          "url": "https://web.archive.org/web/20231128001712/https://taiwan2024.tw/policies/10"
+        },
+        {
+          "label": "海洋國家、航向世界｜競選官網存檔",
+          "url": "https://web.archive.org/web/20231201195015/https://taiwan2024.tw/policies/11"
+        },
+        {
+          "label": "金融創新、前瞻國際｜競選官網存檔",
+          "url": "https://web.archive.org/web/20240106095453/https://taiwan2024.tw/policies/12"
+        },
+        {
+          "label": "尊嚴勞動、友善職場｜競選官網存檔",
+          "url": "https://web.archive.org/web/20240106095457/https://taiwan2024.tw/policies/13"
+        },
+        {
+          "label": "幸福農業、快樂農民｜競選官網存檔",
+          "url": "https://web.archive.org/web/20240106095456/https://taiwan2024.tw/policies/15"
+        },
+        {
+          "label": "人本交通、便捷臺灣｜競選官網存檔",
+          "url": "https://web.archive.org/web/20240106095455/https://taiwan2024.tw/policies/16"
+        },
+        {
+          "label": "觀光立國、世界臺灣｜競選官網存檔",
+          "url": "https://web.archive.org/web/20240106095458/https://taiwan2024.tw/policies/17"
+        },
+        {
+          "label": "科技智慧島、數位新社會｜競選官網存檔",
+          "url": "https://web.archive.org/web/20240106095455/https://taiwan2024.tw/policies/18"
+        },
+        {
+          "label": "多元族群、共榮臺灣｜競選官網存檔",
+          "url": "https://web.archive.org/web/20240106095453/https://taiwan2024.tw/policies/19"
+        },
+        {
+          "label": "性別友善、平權社會｜競選官網存檔",
+          "url": "https://web.archive.org/web/20240106095455/https://taiwan2024.tw/policies/20"
+        },
+        {
+          "label": "均衡臺灣、在地希望｜競選官網存檔",
+          "url": "https://web.archive.org/web/20240106095500/https://taiwan2024.tw/policies/21"
+        },
         {
           "label": "總綱｜完整致詞",
           "url": "https://www.youtube.com/watch?v=ALIJklLl3Qk"
@@ -52,6 +136,122 @@ const people = [
         {
           "label": "競選總部公布 19 篇政見｜中央社",
           "url": "https://www.cna.com.tw/news/aipl/202312280115.aspx"
+        }
+      ],
+      "inventory": [
+        {
+          "title": "總綱與三大施政主軸",
+          "items": [
+            "民主和平、創新經濟、公義永續與中央地方合作。"
+          ]
+        },
+        {
+          "title": "0–22 歲投資未來世代",
+          "items": [
+            "育兒與學費、海外圓夢、青年勞動、居住與公共參與。"
+          ]
+        },
+        {
+          "title": "健康臺灣、樂齡幸福社會",
+          "items": [
+            "醫療人力、健保、癌症、兒少醫療、心理健康及長照。"
+          ]
+        },
+        {
+          "title": "創新經濟、智慧國家",
+          "items": [
+            "產業創新、數位科技、中小企業轉型與人才。"
+          ]
+        },
+        {
+          "title": "文化永續、世界臺灣",
+          "items": [
+            "文化治理、藝文勞動條件、文化消費、館舍與產業。"
+          ]
+        },
+        {
+          "title": "淨零轉型、永續臺灣",
+          "items": [
+            "能源、產業、生活與社會的淨零轉型。"
+          ]
+        },
+        {
+          "title": "公義社會、溫暖臺灣",
+          "items": [
+            "兒少支持、身心障礙服務、高齡友善與社會安全網。"
+          ]
+        },
+        {
+          "title": "體育扎根、全民運動",
+          "items": [
+            "運動專責部會、全民運動、競技選手及賽事與產業。"
+          ]
+        },
+        {
+          "title": "民主和平、四大支柱",
+          "items": [
+            "國防、經濟安全、國際合作及兩岸政策。"
+          ]
+        },
+        {
+          "title": "海洋國家、航向世界",
+          "items": [
+            "海洋安全、海洋保育與文化教育、產業及離島交通。"
+          ]
+        },
+        {
+          "title": "金融創新、前瞻國際",
+          "items": [
+            "資產管理、金融科技、永續及普惠金融。"
+          ]
+        },
+        {
+          "title": "尊嚴勞動、友善職場",
+          "items": [
+            "勞保基金、勞動條件、最低工資及非典型工作。"
+          ]
+        },
+        {
+          "title": "幸福農業、快樂農民",
+          "items": [
+            "農業與農民支持。詳見原始簡報。"
+          ]
+        },
+        {
+          "title": "人本交通、便捷臺灣",
+          "items": [
+            "以人為本的交通建設與移動權。詳見原始簡報。"
+          ]
+        },
+        {
+          "title": "觀光立國、世界臺灣",
+          "items": [
+            "觀光產值、人才研訓、旅遊品牌及國際推廣。"
+          ]
+        },
+        {
+          "title": "科技智慧島、數位新社會",
+          "items": [
+            "科技創新與數位社會。詳見原始簡報。"
+          ]
+        },
+        {
+          "title": "多元族群、共榮臺灣",
+          "items": [
+            "族群共榮與權益。詳見原始簡報。"
+          ]
+        },
+        {
+          "title": "性別友善、平權社會",
+          "items": [
+            "性別平等與多元共融。詳見原始簡報。"
+          ]
+        },
+        {
+          "title": "均衡臺灣、在地希望",
+          "items": [
+            "區域均衡、地方治理與城鄉發展。詳見原始簡報。"
+          ]
         }
       ]
     },
@@ -455,6 +655,326 @@ const people = [
           {
             "label": "文化部｜後續使用資料",
             "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026043008/20201008020503562003.pdf"
+          }
+        ]
+      },
+      {
+        "title": "設立百億青年海外圓夢計畫",
+        "cat": "青年",
+        "s": "prog",
+        "ps": "自提",
+        "pre": false,
+        "promise": "競選官網「0–22 歲投資未來世代」提出設立百億青年海外圓夢計畫。",
+        "result": "教育部計畫已開始受理和執行。核定規劃首年 10 億元，逐年編列至 2028 年累計達百億規模。",
+        "con": [
+          "現有台幣百億可否立即支用？【複查：不成立。教育部核定本採分年預算，受理計畫不等於百億已全編列或支出。】"
+        ],
+        "src": [
+          {
+            "label": "教育部｜核定計畫及分年經費",
+            "url": "https://ws.moe.edu.tw/Download.ashx?icon=.pdf&n=9C7FB99A9292FCA24DB5B7FE08B5635DC4197AEA9D20559F76CD277249A9D20DF136360D940D268318ECA3ADB5DB0757F94EAD141F14C554&u=C099358C81D4876C725695F2070B467E436AA799542CD43DEDF9ABE9E7255C6AAFF49B8969CE14F2D1E6055D01EE4683C4D251A5B9ECDE7921738BF340F64B5B0342A5978D7404BF02E012481CB1FE9E"
+          },
+          {
+            "label": "教育部青年發展署｜實際受理",
+            "url": "https://www.yda.gov.tw/plan.aspx?p=3058&rn=1696"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "0–22 歲投資未來世代｜競選官網存檔",
+            "url": "https://web.archive.org/web/20230927023223/https://taiwan2024.tw/policies/2"
+          }
+        ]
+      },
+      {
+        "title": "落實最低工資法並調升基本工資",
+        "cat": "勞動",
+        "s": "ok",
+        "ps": "自提",
+        "pre": true,
+        "promise": "競選官網「尊嚴勞動、友善職場」提出落實最低工資法並調升基本工資。",
+        "result": "最低工資法在本任前完成立法，制度任內繼續執行；月最低工資在 2025 年為 28,590 元、2026 年為 29,500 元。",
+        "con": [
+          "最低工資法是否由賴政府首次完成立法？【複查：不成立。賴清德的選前勞工政見已提到法案送審，本項的本任成果是制度延續及實際調升。】"
+        ],
+        "src": [
+          {
+            "label": "總統府｜2023 年 12 月 27 日公布最低工資法",
+            "url": "https://www.president.gov.tw/Page/294/49350"
+          },
+          {
+            "label": "勞動部｜歷年工資公告",
+            "url": "https://www.mol.gov.tw/1607/28162/28166/28180/70460/76761/76833/"
+          },
+          {
+            "label": "勞動部｜本任後續審議",
+            "url": "https://www.mol.gov.tw/1607/1632/1633/99195/"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "尊嚴勞動、友善職場｜競選官網存檔",
+            "url": "https://web.archive.org/web/20240106095457/https://taiwan2024.tw/policies/13"
+          }
+        ]
+      },
+      {
+        "title": "修正學生輔導法，健全三級輔導",
+        "cat": "教育",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "競選官網「公義社會、溫暖臺灣」提出修正學生輔導法，健全三級輔導。",
+        "result": "2024 年 12 月 18 日公布學生輔導法修正，納入人力配置及輔導機制改革。",
+        "con": [
+          "公布是否代表所有人力配置要求當日生效？【複查：不成立。法規資料庫另列部分條文自 2027 年 1 月 1 日施行。本項依修法承諾判定。】"
+        ],
+        "src": [
+          {
+            "label": "全國法規資料庫｜修法及生效",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070058"
+          },
+          {
+            "label": "總統府公報｜增訂與修正條文",
+            "url": "https://cac.dila.edu.tw/wp-content/uploads/2024/12/%E5%AD%B8%E7%94%9F%E8%BC%94%E5%B0%8E%E6%B3%95%E6%96%B0%E4%BF%AE113.12.18.pdf"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "公義社會、溫暖臺灣｜競選官網存檔",
+            "url": "https://web.archive.org/web/20231129051003/https://taiwan2024.tw/policies/7"
+          }
+        ]
+      },
+      {
+        "title": "推動強化社會安全網 2.0",
+        "cat": "社福",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "競選官網「公義社會、溫暖臺灣」提出推動強化社會安全網 2.0。",
+        "result": "行政院公布 2026 至 2030 年強化社會安全網 2.0，衛福部提供核定本及 2026 年度推動文件。",
+        "con": [
+          "新一期開始是否代表人員和服務均已完備？【複查：不能。現有證據確認核定與執行，計畫各年人力及家庭服務指標需分別檢驗。】"
+        ],
+        "src": [
+          {
+            "label": "衛福部｜2.0 核定本",
+            "url": "https://topics.mohw.gov.tw/ss/cp-4515-84758-204.html"
+          },
+          {
+            "label": "行政院｜新一期內容",
+            "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/22d17374-5fc6-4d58-ac94-7a1099fd8eb3"
+          },
+          {
+            "label": "衛福部｜2026 年度推動資料",
+            "url": "https://www.mohw.gov.tw/dl-98163-c13b06bb-aaa3-4510-8077-57d58c3426d6.html"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "公義社會、溫暖臺灣｜競選官網存檔",
+            "url": "https://web.archive.org/web/20231129051003/https://taiwan2024.tw/policies/7"
+          }
+        ]
+      },
+      {
+        "title": "65 歲以上個人上網率提高到 65%",
+        "cat": "數位",
+        "s": "prog",
+        "ps": "自提",
+        "pre": false,
+        "promise": "競選官網「公義社會、溫暖臺灣」提出65 歲以上個人上網率提高到 65%。",
+        "result": "114 年數位近用調查表 8-9 顯示，65 歲以上個人上網率為 63.3%，較 113 年的 51.5% 成長 11.8 個百分點。",
+        "con": [
+          "能否用全體的 90.3% 認定達標？【複查：不能。承諾母群為 65 歲以上，需使用該年齡層，現距目標 1.7 個百分點。】"
+        ],
+        "src": [
+          {
+            "label": "數發部調查報告｜表 8-9",
+            "url": "https://srda.sinica.edu.tw/file/dc21b572-2dc6-4fdf-a438-244ed64d9b3d"
+          },
+          {
+            "label": "數發部｜調查方法與抽樣",
+            "url": "https://moda.gov.tw/digital-affairs/digital-service/dv-survey/18672"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "公義社會、溫暖臺灣｜競選官網存檔",
+            "url": "https://web.archive.org/web/20231129051003/https://taiwan2024.tw/policies/7"
+          }
+        ]
+      },
+      {
+        "title": "2030 年觀光產值達兆元",
+        "cat": "觀光",
+        "s": "prog",
+        "ps": "自提",
+        "pre": false,
+        "promise": "競選官網「觀光立國、世界臺灣」提出2030 年觀光產值達兆元。",
+        "result": "交通部已提出觀光 2030 方案。2026 年公布的 2027 年政策目標為超過 9,000 億元，並以 2030 年兆元為最終目標。",
+        "con": [
+          "觀光預算或旅客數能否算成觀光產值？【複查：不能。主管機關分別列預算、產值及人次。本項期限跨出現任，尚待 2030 年同口徑實績。】"
+        ],
+        "src": [
+          {
+            "label": "交通部觀光署｜Tourism 2030 指標",
+            "url": "https://admin.taiwan.net.tw/fapi/AttFile?id=39775&type=AttFile"
+          },
+          {
+            "label": "中央社｜2027 年階段目標",
+            "url": "https://www.cna.com.tw/news/ahel/202610290193.aspx"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "觀光立國、世界臺灣｜競選官網存檔",
+            "url": "https://web.archive.org/web/20240106095458/https://taiwan2024.tw/policies/17"
+          }
+        ]
+      },
+      {
+        "title": "籌設觀光研訓專責機構",
+        "cat": "觀光",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "競選官網「觀光立國、世界臺灣」提出籌設觀光研訓專責機構。",
+        "result": "財團法人台灣觀光研訓院於 2026 年 7 月 22 日揭牌成立，由交通部及民間共同捐助。",
+        "con": [
+          "是否只停在籌設？【複查：不成立。行政院及交通部公告正式成立；長期研究與人才培育成效仍是另一項評估。】"
+        ],
+        "src": [
+          {
+            "label": "行政院｜正式成立",
+            "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/258f4b87-a51b-4450-9860-26c3ddf05f0c"
+          },
+          {
+            "label": "交通部觀光署｜揭牌及職能",
+            "url": "https://www.tad.gov.tw/m1.aspx?sNo=0044488"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "觀光立國、世界臺灣｜競選官網存檔",
+            "url": "https://web.archive.org/web/20240106095458/https://taiwan2024.tw/policies/17"
+          }
+        ]
+      },
+      {
+        "title": "提出黃金計畫 3.0",
+        "cat": "運動",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "競選官網「體育扎根、全民運動」提出提出黃金計畫 3.0。",
+        "result": "國家運動訓練中心推出面向奧運競技菁英的黃金計畫 3.0，並訂選手級別與進退場規定。",
+        "con": [
+          "是否用推出計畫等同已取得奧運成績？【複查：不能。本項查核計畫措施是否推動，競賽結果仍須以賽事資料認定。】"
+        ],
+        "src": [
+          {
+            "label": "國家運動訓練中心｜計畫內容",
+            "url": "https://www.nstc.org.tw/Uploads/Common/202508261659160567522.pdf"
+          },
+          {
+            "label": "國家運動訓練中心｜後續年度預算",
+            "url": "https://www.nstc.org.tw/Uploads/Common/202608281346445956878.pdf"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "體育扎根、全民運動｜競選官網存檔",
+            "url": "https://web.archive.org/web/20231201204232/https://taiwan2024.tw/policies/9"
+          }
+        ]
+      },
+      {
+        "title": "持續以公務預算撥補勞保基金",
+        "cat": "勞動",
+        "s": "ok",
+        "ps": "自提",
+        "pre": true,
+        "promise": "競選官網「尊嚴勞動、友善職場」提出持續以公務預算撥補勞保基金。",
+        "result": "勞動部列 2024、2025 年各編列 1,300 億元，其中每年包含 100 億元特別預算；2026 年亦有一般及特別預算規劃。",
+        "con": [
+          "金額能否取代勞保長期財務健全的證明？【複查：不能。撥補措施可以查核，財務永續須另以精算與決算對照。累積撥補包含前任政府自 2020 年起實施的款項。】"
+        ],
+        "src": [
+          {
+            "label": "勞動部｜分年度金額與來源",
+            "url": "https://www.mol.gov.tw/1607/1632/1640/80408/?cprint=pt"
+          },
+          {
+            "label": "立法院預算中心｜2026 年財源分析",
+            "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56115&pid=255311"
+          },
+          {
+            "label": "勞動部｜2026 年執行更新",
+            "url": "https://www.mol.gov.tw/1607/1632/1633/90583/"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "尊嚴勞動、友善職場｜競選官網存檔",
+            "url": "https://web.archive.org/web/20240106095457/https://taiwan2024.tw/policies/13"
+          }
+        ]
+      },
+      {
+        "title": "推動亞洲資產管理中心",
+        "cat": "金融",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "競選官網「金融創新、前瞻國際」提出推動亞洲資產管理中心。",
+        "result": "金管會在任內推動亞洲資產管理中心，高雄示範專區已運作並於 2026 年 7 月滿一周年。",
+        "con": [
+          "資產管理規模成長是否都來自高雄專區？【複查：不能。全國與專區規模不同，也不可完全歸因政策。本項按專區實際推出評定。】"
+        ],
+        "src": [
+          {
+            "label": "行政院｜專區成立周年",
+            "url": "https://www.ey.gov.tw/Page/AF73D471993DF350/7b893739-f9ba-4b1b-aaea-025f2fe64481"
+          },
+          {
+            "label": "經濟日報｜金融業規模統計",
+            "url": "https://money.udn.com/money/story/5613/9570341"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "金融創新、前瞻國際｜競選官網存檔",
+            "url": "https://web.archive.org/web/20240106095453/https://taiwan2024.tw/policies/12"
+          }
+        ]
+      },
+      {
+        "title": "心理健康支持方案向下延伸至國小",
+        "cat": "醫療",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "競選官網「公義社會、溫暖臺灣」提出心理健康支持方案向下延伸至國小。",
+        "result": "衛福部補助由原本青少年及青年方案擴為 15 至 45 歲。兒少另有教育、衛生體系服務，但公開方案未涵蓋一般國小年齡。",
+        "con": [
+          "校園輔導能否當作同一諮商補助方案延伸到國小？【複查：不能。現有衛福部方案明訂 15 歲門檻，其他制度須分開評估。】"
+        ],
+        "src": [
+          {
+            "label": "衛福部｜年齡資格",
+            "url": "https://www.health.ntpc.gov.tw/basic/?code=node12849&func=node&join=12849&mode=download&path=MTEzLTExNOW5tOW6puOAjDE1LTQ15q2y6Z2S5aOv5LiW5Luj5b%282BD55CG5YGl5bq35pSv5oyB5pa55qGI44CN6KiI55Wr5pu4KDExMzA4MDfkv67oqILniYgpXzI0MDgwODA5NDEyOQ%283D%283D.pdf"
+          },
+          {
+            "label": "行政院青年諮詢委員會｜政策答覆",
+            "url": "https://advisory.yda.gov.tw/proposals-detail/301"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "公義社會、溫暖臺灣｜競選官網存檔",
+            "url": "https://web.archive.org/web/20231129051003/https://taiwan2024.tw/policies/7"
           }
         ]
       }
