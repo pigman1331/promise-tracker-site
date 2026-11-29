@@ -713,6 +713,37 @@ const people = [
           "label": "綠色交通政見與文件出處｜環境資訊中心",
           "url": "https://e-info.org.tw/node/235484"
         }
+      ],
+      "additionalPledges": [
+        {
+          "section": "安｜托老扶幼",
+          "title": "推動好日子愛心大平台 2.0",
+          "question": "核對平台版本、實際服務與合作單位。"
+        },
+        {
+          "section": "居｜韌性宜居",
+          "title": "推動青銀共居",
+          "question": "查方案規模、入住戶數與首任基準。"
+        },
+        {
+          "section": "居｜韌性宜居",
+          "title": "推動都更三箭",
+          "question": "選前已推動。比對本任新增受理、核准與完工案。",
+          "evidence": {
+            "label": "都市更新研究發展基金會｜2022 年選前基準",
+            "url": "https://www.ur.org.tw/mynews/view/4121"
+          }
+        },
+        {
+          "section": "樂｜永續人文",
+          "title": "推動淡蘭古道",
+          "question": "查任期內新增整修、開放路段與維護紀錄。"
+        },
+        {
+          "section": "業｜智慧科技",
+          "title": "發展汐止、瑞芳的生技與資通訊產業",
+          "question": "查產業基地、招商及實際進駐。"
+        }
       ]
     },
     "e": "2022",
@@ -890,6 +921,42 @@ const people = [
           "label": "2022/11/15 公辦政見發表會｜公視完整紀錄",
           "url": "https://news.pts.org.tw/live/25"
         }
+      ],
+      "additionalPledges": [
+        {
+          "section": "宜居第 2 項",
+          "title": "規劃鐵路地下化原路廊的林園大道",
+          "question": "分別查鐵路工程和市府地面廊道規劃。"
+        },
+        {
+          "section": "宜居第 3 項",
+          "title": "推動公車與 YouBike 免費「幸福里程」",
+          "question": "交通局工作報告有兩種運具的規劃。續查實際生效票價與優惠範圍。",
+          "evidence": {
+            "label": "桃園市交通局｜議會工作報告",
+            "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=5qGD5ZyS5biC6K2w5pyD56ysM%2BWxhuesrDPmrKHlrprmnJ%2FmnIPkuqTpgJrlsYDlt6XkvZzloLHlkYoucGRm&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzc5MjEvMTI2MzQyMS84OTc2MjVlNS0yOGFkLTQ0ZDMtYmQ1MC1jZmQ4ZDQ1ZWJkMGEucGRm"
+          }
+        },
+        {
+          "section": "宜居第 4 項",
+          "title": "增設共融遊戲特色公園",
+          "question": "比對新增園區、開放日期及共融設施。"
+        },
+        {
+          "section": "宜居第 6 項",
+          "title": "增設社區長照站與長照中心",
+          "question": "依選前營運數，查本任新增與歇業。"
+        },
+        {
+          "section": "智慧科技第 11 項",
+          "title": "培育偏鄉師資並導入遠距教學",
+          "question": "查培訓及實際開課，區分中央計畫與市府措施。"
+        },
+        {
+          "section": "智慧科技第 10 項",
+          "title": "建立「孿生桃園」數位城市",
+          "question": "查建置範圍、實際用途及驗收。"
+        }
       ]
     },
     "e": "2022",
@@ -1066,6 +1133,33 @@ const people = [
         {
           "label": "2022/11/15 公辦政見發表會｜中央社紀錄",
           "url": "https://www.cna.com.tw/news/aipl/202211150371.aspx"
+        }
+      ],
+      "additionalPledges": [
+        {
+          "section": "第 1 項",
+          "title": "發展機場捷運橘線",
+          "question": "核對可行性研究及綜合規劃進度。"
+        },
+        {
+          "section": "第 1 項",
+          "title": "發展屯區捷運紫線",
+          "question": "查中央審查與地方修正進度。"
+        },
+        {
+          "section": "第 4 項",
+          "title": "續建美樂地共融公園",
+          "question": "查任內新增開放公園。"
+        },
+        {
+          "section": "第 7 項",
+          "title": "擴大教師全時進修計畫",
+          "question": "比較各學年名額、資格與參加人數。"
+        },
+        {
+          "section": "第 8 項",
+          "title": "設立青創夢想家單一服務窗口",
+          "question": "查設立時間、服務範圍及受理紀錄。"
         }
       ]
     },
@@ -1297,6 +1391,33 @@ const people = [
             "協助在地創業與就業、改善職場安全並推動居住正義"
           ]
         }
+      ],
+      "additionalPledges": [
+        {
+          "section": "永續第 4 段",
+          "title": "將資源回收率提高到 70%",
+          "question": "比對同口徑年度統計及公報目標。"
+        },
+        {
+          "section": "全齡照顧第 10 段",
+          "title": "規劃第三處市立醫院",
+          "question": "查市立第三院選址與核定規劃，區分其他主管機關的醫院。"
+        },
+        {
+          "section": "文化第 12 段",
+          "title": "啟用原住民創意中心",
+          "question": "查正式對外開放與營運日期。"
+        },
+        {
+          "section": "產業第 1 段",
+          "title": "推動柳營科工區第三期擴編",
+          "question": "查土地取得、工程與招商。"
+        },
+        {
+          "section": "交通第 4 段",
+          "title": "持續新建立體停車場",
+          "question": "區分選前已開工及本任新增的案場、完工與開放。"
+        }
       ]
     },
     "e": "2022",
@@ -1469,6 +1590,42 @@ const people = [
         {
           "label": "「四大優先 PLUS」｜華視競選政見整理",
           "url": "https://news.cts.com.tw/cts/politics/202211/202211012104863.html"
+        }
+      ],
+      "additionalPledges": [
+        {
+          "section": "第 7 項",
+          "title": "推動岡山路竹捷運延伸線",
+          "question": "按標段核對選前核定、本任動工與通車。"
+        },
+        {
+          "section": "第 7 項",
+          "title": "推動小港林園捷運線",
+          "question": "中央選前已核定，查本任工程進度。"
+        },
+        {
+          "section": "第 7 項",
+          "title": "推動捷運黃線",
+          "question": "捷運局已列路線工程進度。再比對選前基準與本任各標段的進度。",
+          "evidence": {
+            "label": "高雄市捷運局｜路線進度圖",
+            "url": "https://mtbu.kcg.gov.tw/KaohsiungMetro/Roadmapschedule.html"
+          }
+        },
+        {
+          "section": "第 8 項",
+          "title": "加速闢建國道 7 號",
+          "question": "查中央主責的核定、發包與施工，以及市府協調事項。"
+        },
+        {
+          "section": "第 12 項",
+          "title": "續建國民運動中心",
+          "question": "核對本任新增場館、完工與開放日期。"
+        },
+        {
+          "section": "第 17 項",
+          "title": "改善月經貧窮",
+          "question": "查免費生理用品的適用對象、發放點及領取紀錄。"
         }
       ]
     },
@@ -1744,6 +1901,66 @@ people.find(person => person.id === "tainan").items.push({
     {
       "label": "中央社｜2026/10/27 啟動試運轉",
       "url": "https://www.cna.com.tw/news/aloc/202610270095.aspx"
+    }
+  ]
+});
+
+people.find(person => person.id === "taichung").items.push({
+  "cat": "醫療",
+  "title": "興建市立醫院",
+  "promise": "2022 年市長選舉公報第 6 項提出興建市立醫院。",
+  "result": "臺中市立老人復健綜合醫院採 BOT，由中國醫藥大學興建經營，2025 年 9 月 24 日營運、12 月 6 日舉行開幕典禮。",
+  "s": "ok",
+  "ps": "自提",
+  "pre": true,
+  "con": [
+    "是否為本任才啟動？【複查：不成立，2022 年 10 月 17 日已動土。此案在前一任期已開始興建，本任完成並營運，故列為先行實施。】",
+    "BOT 是否算市立醫院？【複查：算，醫院正式名稱為市立老人復健綜合醫院，營運單位受市府委託。】"
+  ],
+  "src": [
+    {
+      "label": "中央選舉委員會｜2022 年選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    {
+      "label": "院方保存｜2022 年動土紀錄",
+      "url": "https://www.tmgrgh.org.tw/NewsInfo/NewsArticle?no=9043"
+    },
+    {
+      "label": "院方｜2025 年 9 月營運紀錄",
+      "url": "https://www.tmgrgh.org.tw/NewsInfo/NewsArticle?no=9050"
+    },
+    {
+      "label": "中央社｜2025 年 12 月開幕",
+      "url": "https://www.cna.com.tw/news/ahel/202512060103.aspx"
+    }
+  ]
+});
+
+people.find(person => person.id === "tainan").items.push({
+  "cat": "農業",
+  "title": "在將軍漁港設置水產加工運籌中心",
+  "promise": "2022 年選舉公報將在將軍漁港設置水產加工運籌中心列入新農業三核心。",
+  "result": "將軍智慧水產加工及物流運籌中心的智慧水產示範基地於 2026 年 10 月 12 日正式啟用，經費由中央與地方共同投入。",
+  "s": "ok",
+  "ps": "自提",
+  "pre": false,
+  "con": [
+    "是否只完工、尚未啟用？【複查：不成立，市府紀錄和中央社同日確認基地正式啟用。】",
+    "是否已證明實際年產能？【複查：仍無法判斷，啟用時所述處理量是預估或設計量，尚缺全年實際營運統計。此項按設置及啟用核對。】"
+  ],
+  "src": [
+    {
+      "label": "中央選舉委員會｜2022 年選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/111%E5%B9%B4/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    {
+      "label": "臺南市政府｜啟用紀錄",
+      "url": "https://origin-www.tainan.gov.tw/News_Content.aspx?n=13370&s=8841043"
+    },
+    {
+      "label": "中央社｜2026 年 10 月 12 日啟用報導",
+      "url": "https://www.cna.com.tw/news/aloc/202610120083.aspx"
     }
   ]
 });
