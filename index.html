@@ -135,7 +135,7 @@
     byId("campaign-inventory").hidden = inventory.length === 0;
     byId("campaign-inventory").open = false;
     const inventoryCount = inventory.reduce((count, group) => count + group.items.length, 0);
-    byId("campaign-inventory-title").textContent = "查看公報政見摘要｜" + inventory.length + " 大主軸・" + inventoryCount + " 段";
+    byId("campaign-inventory-title").textContent = (person.id === "lai" ? "查看國家希望工程篇目｜" + inventory.length + " 篇" : "查看公報政見摘要｜" + inventory.length + " 大主軸・" + inventoryCount + " 段");
     byId("campaign-inventory-groups").innerHTML = inventory.map(group =>
       "<h4>" + safe(group.title) + "</h4><ul>" + group.items.map(item => "<li>" + safe(item) + "</li>").join("") + "</ul>"
     ).join("");
