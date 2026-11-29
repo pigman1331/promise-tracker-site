@@ -2790,7 +2790,7 @@ people.push(...[
     "region": "臺北市",
     "party": "無黨籍",
     "term": "2014-12-25 至 2018-12-24",
-    "note": "已建立競選政見資料，任內查核待完成。",
+    "note": "已開始查核，分數目前僅涵蓋首項判定。",
     "official": null,
     "bulletin": {
       "label": "2014 年臺北市市長選舉公報",
@@ -2819,14 +2819,6 @@ people.push(...[
           "promiseSource": {
             "label": "2014 年臺北市市長選舉公報",
             "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/01%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "公辦政見發表會",
-          "title": "實施參與式預算",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://www.taiwanenews.com/doc/weekly150.pdf"
           }
         },
         {
@@ -2887,7 +2879,37 @@ people.push(...[
         }
       ]
     },
-    "items": []
+    "items": [
+      {
+        "title": "實施參與式預算",
+        "cat": "公民參與",
+        "s": "ok",
+        "ps": "口頭",
+        "pre": false,
+        "promise": "2014 公辦政見發表會提出參與式預算，讓市民提案。",
+        "result": "臺北市 2015 年試辦，2016 年 4 月起啟動各區公民提案流程。",
+        "con": [
+          "是否只有宣示，未有市民提案程序？【複查：不成立。審計研究記錄試辦與提案、審查、預算程序，市府收錄的研究亦記載 2016 年啟動提案。】",
+          "制度上路是否代表各提案都執行？【複查：不成立。本項核對制度是否實施，各案完成率是另一個問題。】"
+        ],
+        "src": [
+          {
+            "label": "審計部刊物｜參與式預算執行成效",
+            "url": "https://press.audit.gov.tw/journal/file.php?id=z9NvUvwWGEqualWGEqualw8BGz689WGPlusvRFz5Y&type=read"
+          },
+          {
+            "label": "臺北市政府｜成案經驗與反思",
+            "url": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=abcb82c9-8622-4c45-be05-c14a329d3f72"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://www.taiwanenews.com/doc/weekly150.pdf"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "newtaipei-2014",
@@ -2897,7 +2919,7 @@ people.push(...[
     "region": "新北市",
     "party": "中國國民黨",
     "term": "2014-12-25 至 2018-12-24",
-    "note": "已建立競選政見資料，任內查核待完成。",
+    "note": "已開始查核，分數目前僅涵蓋首項判定。",
     "official": null,
     "bulletin": {
       "label": "2014 年新北市市長選舉公報",
@@ -2951,18 +2973,44 @@ people.push(...[
             "label": "競選發表或當年報導",
             "url": "https://npost.tw/archives/11784"
           }
-        },
-        {
-          "section": "選前交通主張",
-          "title": "安坑輕軌以 7 年內完成為目標",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://www.cna.com.tw/news/ahel/201411110180.aspx"
-          }
         }
       ]
     },
-    "items": []
+    "items": [
+      {
+        "title": "安坑輕軌以 7 年內完成為目標",
+        "cat": "交通",
+        "s": "part",
+        "ps": "口頭",
+        "pre": false,
+        "promise": "朱立倫於 2014/11/11 的安坑路廊先期工程場合表示，安坑輕軌以 7 年內完成為目標。",
+        "result": "安坑輕軌主體工程於 2016/04/06 開工。朱立倫在 2018 年卸任時工程仍在進行。新北市捷運工程局記載 2023/02/10 通車。",
+        "con": [
+          "七年如何起算？【複查：原報導未訂明。若從 2014 年宣示起算，通車已超過七年；若從 2016 年主體開工起算，通車在七年內。本項依任內已開工、尚未交付評為部分達成。】",
+          "2014 年是否已開工？【複查：先期路廊與主體工程不同。市府當時說明為聯合動土，捷運工程局另列主體工程於 2016 年開工。】"
+        ],
+        "src": [
+          {
+            "label": "新北市捷運工程局｜安坑線大事紀",
+            "url": "https://www.dorts.ntpc.gov.tw/about/route/jW0OdPGn2nbJ"
+          },
+          {
+            "label": "運安會｜鐵道安全統計",
+            "url": "https://www.ttsb.gov.tw/media/8135/%E5%8F%B0%E7%81%A3%E9%90%B5%E9%81%93%E5%AE%89%E5%85%A8%E7%B5%B1%E8%A8%88_2014-2023.pdf?mediaDL=true"
+          },
+          {
+            "label": "新北市政府｜2014 聯合動工",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=201411110021&id=28"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/ahel/201411110180.aspx"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "taoyuan-2014",
@@ -2972,7 +3020,7 @@ people.push(...[
     "region": "桃園市",
     "party": "民主進步黨",
     "term": "2014-12-25 至 2018-12-24",
-    "note": "已建立競選政見資料，任內查核待完成。",
+    "note": "已開始查核，分數目前僅涵蓋首項判定。",
     "official": null,
     "bulletin": {
       "label": "2014 年桃園市市長選舉公報",
@@ -3068,14 +3116,6 @@ people.push(...[
           }
         },
         {
-          "section": "第 7 項",
-          "title": "成立青年事務局",
-          "promiseSource": {
-            "label": "2014 年桃園市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
           "section": "第 10 項",
           "title": "興建航空博物館",
           "promiseSource": {
@@ -3085,7 +3125,36 @@ people.push(...[
         }
       ]
     },
-    "items": []
+    "items": [
+      {
+        "title": "成立青年事務局",
+        "cat": "青年",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年市長選舉公報第 7 項提出成立青年事務局，專責青年就業、創業及文化休閒。",
+        "result": "桃園市青年事務局於 2015/04/01 正式成立。",
+        "con": [
+          "是否只有成立諮詢委員會？【複查：不成立。市府公報載明青年事務局的正式成立日，當日媒體也記錄揭牌與首任局長到任。】"
+        ],
+        "src": [
+          {
+            "label": "桃園市政府公報第 111 年第 1 期｜成立日期",
+            "url": "https://gazette.tycg.gov.tw/TYBulletin/Doc/11101.pdf"
+          },
+          {
+            "label": "亞太新聞網｜2015 年揭牌",
+            "url": "https://www.atanews.net/?taiwan-taoyuan=4359"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "taichung-2014",
@@ -3095,7 +3164,7 @@ people.push(...[
     "region": "臺中市",
     "party": "民主進步黨",
     "term": "2014-12-25 至 2018-12-24",
-    "note": "已建立競選政見資料，任內查核待完成。",
+    "note": "已開始查核，分數目前僅涵蓋首項判定。",
     "official": null,
     "bulletin": {
       "label": "2014 年臺中市市長選舉公報",
@@ -3175,14 +3244,6 @@ people.push(...[
           }
         },
         {
-          "section": "第 9 項",
-          "title": "成立食物銀行",
-          "promiseSource": {
-            "label": "2014 年臺中市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
           "section": "第 10 項",
           "title": "興建社會住宅",
           "promiseSource": {
@@ -3208,7 +3269,41 @@ people.push(...[
         }
       ]
     },
-    "items": []
+    "items": [
+      {
+        "title": "成立食物銀行",
+        "cat": "社福",
+        "s": "ok",
+        "ps": "自提",
+        "pre": true,
+        "promise": "2014 年市長選舉公報第 9 項把食物銀行列為三項資源共享措施之一。",
+        "result": "臺中原已有愛心食物銀行。林佳龍任內於 2015/01/17 開設食物銀行聯盟店，後續以自治條例及預算延續服務。",
+        "con": [
+          "食物銀行是不是林佳龍任內才有？【複查：不是。市府資料記載 2009 年已創立愛心食物銀行，2012 年創辦實體食物銀行。2015 年開設的是聯盟店。】",
+          "是否只有揭牌？【複查：2016 年社會局記錄 3 家實體店、30 處發放站持續服務。本項為既有政策延續並標先行實施。】"
+        ],
+        "src": [
+          {
+            "label": "臺中市府刊物｜既有食物銀行沿革",
+            "url": "https://www.taichung.gov.tw/media/271337/562915274571.pdf"
+          },
+          {
+            "label": "臺中市政府｜2015 年聯盟店正式營運",
+            "url": "https://www.taichung.gov.tw/8868/8872/9962/958539"
+          },
+          {
+            "label": "臺中市政府｜2016 年服務與預算",
+            "url": "https://www.taichung.gov.tw/985584/post"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tainan-2014",
@@ -3218,7 +3313,7 @@ people.push(...[
     "region": "臺南市",
     "party": "民主進步黨",
     "term": "2014-12-25 至 2017-09-07",
-    "note": "已建立競選政見資料，任內查核待完成。 2017/09/07 交接，由李孟諺代理市長。",
+    "note": "已開始查核，分數目前僅涵蓋首項判定。 2017/09/07 交接，由李孟諺代理市長。",
     "official": null,
     "bulletin": {
       "label": "2014 年臺南市市長選舉公報",
@@ -3249,14 +3344,6 @@ people.push(...[
         {
           "section": "第 1 項",
           "title": "興建圖書總館",
-          "promiseSource": {
-            "label": "2014 年臺南市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "第 1 項",
-          "title": "升級左鎮化石館",
           "promiseSource": {
             "label": "2014 年臺南市市長選舉公報",
             "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
@@ -3336,7 +3423,41 @@ people.push(...[
         }
       ]
     },
-    "items": []
+    "items": [
+      {
+        "title": "升級左鎮化石館",
+        "cat": "文化",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年市長選舉公報「文化立市」項下提出升級左鎮化石館。",
+        "result": "左鎮菜寮化石文化園區於 2017 年 1 月開始改建，賴清德在當年 9 月交接離任。園區於 2019/05/12 開幕。",
+        "con": [
+          "2019 年開幕能否算為本任內完成？【複查：不能。市府文件及中央社均確認開幕在 2019 年，晚於賴清德離任。】",
+          "本任是否僅做規劃？【複查：不是。學校函明載施工期間自 2017 年 1 月開始並暫停開放，證實工程已進入執行。】"
+        ],
+        "src": [
+          {
+            "label": "光榮國小｜2017 年園區興建及暫停開放函",
+            "url": "https://w3fs.tainan.gov.tw/Download.ashx?n=6Ieq54S25Y%2By5pWZ6IKy6aSoLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNjYvcmVsZmlsZS8xMTMzNS8xMTc2MTEvNmY4YzIyYWQtZTkwYS00YjllLWIzNGMtNzRkZjU1M2U2OTBkLnBkZg%3D%3D"
+          },
+          {
+            "label": "中央社｜2019 年正式開幕",
+            "url": "https://www.cna.com.tw/news/aloc/201905120067.aspx"
+          },
+          {
+            "label": "中央社｜2017 年市長交接",
+            "url": "https://www.cna.com.tw/news/aipl/201709070318.aspx"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "kaohsiung-2014",
@@ -3346,7 +3467,7 @@ people.push(...[
     "region": "高雄市",
     "party": "民主進步黨",
     "term": "2014-12-25 至 2018-04-20",
-    "note": "已建立競選政見資料，任內查核待完成。 2018/04/20 交接，許立明自 04/21 起代理。",
+    "note": "已開始查核，分數目前僅涵蓋首項判定。 2018/04/20 交接，許立明自 04/21 起代理。",
     "official": null,
     "bulletin": {
       "label": "2014 年高雄市市長選舉公報",
@@ -3411,14 +3532,6 @@ people.push(...[
           }
         },
         {
-          "section": "宜居城市",
-          "title": "完成亞洲新灣區重點公共工程",
-          "promiseSource": {
-            "label": "2014 年高雄市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
           "section": "競選施政白皮書",
           "title": "推動亞洲新灣區二部曲",
           "promiseSource": {
@@ -3452,6 +3565,44 @@ people.push(...[
         }
       ]
     },
-    "items": []
+    "items": [
+      {
+        "title": "完成亞洲新灣區重點公共工程",
+        "cat": "城市建設",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年公報提出完成以亞洲新灣區領航的公共工程，並整合大眾運輸。",
+        "result": "陳菊任內高雄水岸輕軌第一階段於 2017/09/26 全線通車。同期列入的高雄流行音樂中心及高雄港旅運中心分別到 2021 年及 2023 年才啟用。",
+        "con": [
+          "水岸輕軌通車能否代表新灣區重點工程全數完成？【複查：不能。輕軌有任內通車紀錄，高流與港埠旅運中心則在離任後啟用。】",
+          "能否把展覽館算成本任新增成果？【複查：不能。市府資料記載展覽館 2014 年 4 月已開幕，早於本任期。】"
+        ],
+        "src": [
+          {
+            "label": "高雄市政府｜亞洲新灣區工程範圍及選前基準",
+            "url": "https://takao.kcg.gov.tw/article/2074"
+          },
+          {
+            "label": "交通部運輸研究所｜輕軌第一階段通車",
+            "url": "https://www.iot.gov.tw/uploads/asset/data/6619651f367376304acd4d1f/109-112-1431%E5%85%A8%E6%96%87.pdf"
+          },
+          {
+            "label": "高雄流行音樂中心｜2021 年開幕",
+            "url": "https://kpmc.com.tw/newslist/1026/"
+          },
+          {
+            "label": "臺灣港務公司｜旅運中心啟用",
+            "url": "https://www.twport.com.tw/fapi/AttFile?id=13240&l=1&type=AttFile"
+          }
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ]
+      }
+    ]
   }
 ]);
