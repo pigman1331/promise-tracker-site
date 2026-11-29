@@ -2539,6 +2539,33 @@ const people = [
             "label": "競選發表或當年報導",
             "url": "https://www.cna.com.tw/news/aloc/201810030235.aspx"
           }
+        },
+        {
+          "section": "2018 年教育政見受訪",
+          "title": "建立可供家長線上查詢收托量的托育管理平台",
+          "question": "查現行與歷年系統上線、公開欄位及收托資訊。",
+          "promiseSource": {
+            "label": "國語日報｜2018/10/11 新北市長候選人教育政見",
+            "url": "https://www.mdnkids.com/search_content.asp?Serial_NO=+109253"
+          }
+        },
+        {
+          "section": "2018 年教育政見受訪",
+          "title": "持續建置職業試探及體驗教育中心",
+          "question": "比對教育局任期內逐年開設學校及中心。",
+          "promiseSource": {
+            "label": "國語日報｜2018/10/11 新北市長候選人教育政見",
+            "url": "https://www.mdnkids.com/search_content.asp?Serial_NO=+109253"
+          }
+        },
+        {
+          "section": "2018 年教育政見受訪",
+          "title": "升級中小學校園網路",
+          "question": "核對學校涵蓋率、網速指標及中央補助項目。",
+          "promiseSource": {
+            "label": "國語日報｜2018/10/11 新北市長候選人教育政見",
+            "url": "https://www.mdnkids.com/search_content.asp?Serial_NO=+109253"
+          }
         }
       ]
     },
@@ -2576,6 +2603,38 @@ const people = [
           {
             "label": "競選發表或當年報導",
             "url": "https://www.cna.com.tw/news/aloc/201810190275.aspx"
+          }
+        ]
+      },
+      {
+        "title": "延續公幼每年增設 25 班",
+        "cat": "教育",
+        "promise": "2018 年候選人對媒體表示，將延續公幼每年增加 25 班的速度。",
+        "result": "市府公布 2019 至 2022 年公共化幼兒園累計增設 183 班。現有來源統計公立及非營利幼兒園合計。",
+        "s": "na",
+        "pre": false,
+        "ps": "口頭",
+        "promiseSrc": [
+          {
+            "label": "國語日報｜2018/10/11 新北市長候選人教育政見",
+            "url": "https://www.mdnkids.com/search_content.asp?Serial_NO=+109253"
+          }
+        ],
+        "con": [
+          "183 班能否證明每一年都各增 25 班公立幼兒園？【複查：仍無法判斷。已查到四年公共化合計，缺逐年分列的公立幼兒園班數。選後市府曾用公共化口徑描述目標。】"
+        ],
+        "src": [
+          {
+            "label": "新北市教育局｜2019 至 2022 年增班合計",
+            "url": "https://www.ntpc.edu.tw/home.jsp?act=be4f48068b2b0031&dataserno=2e0926cdf2eacbdd91e8f80e635f9d74&id=d127e0ce0f4f407b"
+          },
+          {
+            "label": "新北市政府｜2019 年執行口徑",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=201901310036&id=28"
+          },
+          {
+            "label": "TVBS｜任內實施報導",
+            "url": "https://news.tvbs.com.tw/life/1891427"
           }
         ]
       }
@@ -3520,8 +3579,8 @@ const people = [
     "note": "任期查核進行中，分數依已查核的承諾計算。",
     "official": null,
     "bulletin": {
-      "label": "2014 年新北市市長選舉公報",
-      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/02%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+      "label": "2014 年新北市選舉公報｜第 3 號朱立倫",
+      "url": "https://web.cec.gov.tw/api/file/c0a208ba-888a-4b2b-8691-e7744c5918fa.pdf"
     },
     "discovery": {
       "label": "中選會｜當選人公告",
@@ -3530,7 +3589,12 @@ const people = [
     "campaign": {
       "title": "2014 競選政見｜朱立倫",
       "summary": "已確認 6 項承諾的競選來源，實績依下方查核進度顯示。 回查選前發表及報導後，仍待取得完整競選官網或白皮書。",
-      "sources": [],
+      "sources": [
+        {
+          "label": "2014 年新北市選舉公報｜第 3 號朱立倫",
+          "url": "https://web.cec.gov.tw/api/file/c0a208ba-888a-4b2b-8691-e7744c5918fa.pdf"
+        }
+      ],
       "additionalPledges": [
         {
           "section": "連任社福政見",
@@ -3543,14 +3607,6 @@ const people = [
         {
           "section": "連任社福政見",
           "title": "推動超商幸福保衛站及社工協助",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://npost.tw/archives/11784"
-          }
-        },
-        {
-          "section": "連任社福政見",
-          "title": "推動社區老人共餐",
           "promiseSource": {
             "label": "競選發表或當年報導",
             "url": "https://npost.tw/archives/11784"
@@ -3653,6 +3709,90 @@ const people = [
           {
             "label": "競選發表或當年報導",
             "url": "https://npost.tw/archives/11784"
+          }
+        ]
+      },
+      {
+        "title": "續推社區老人共餐",
+        "cat": "社福",
+        "promise": "2014 年公報提出鼓勵鄰里提供老人共餐。",
+        "result": "行政院 2018 年 3 月資料記錄新北市有 800 多個共餐據點，中央社同年訪查記錄社區共餐持續辦理。",
+        "s": "ok",
+        "pre": true,
+        "ps": "自提",
+        "promiseSrc": [
+          {
+            "label": "2014 年新北市選舉公報｜第 3 號朱立倫",
+            "url": "https://web.cec.gov.tw/api/file/c0a208ba-888a-4b2b-8691-e7744c5918fa.pdf"
+          }
+        ],
+        "con": [
+          "是否為本任才開辦？【複查：不成立。共餐制度於上任初期即有，2018 年的資料只能確認既有措施持續及據點規模。】"
+        ],
+        "src": [
+          {
+            "label": "行政院｜2018 年新北長照業務座談",
+            "url": "https://www.ey.gov.tw/Page/AF73D471993DF350/40dc19e7-c300-4a4f-9c52-66d67ac00353"
+          },
+          {
+            "label": "中央社｜2018 年共餐實地報導",
+            "url": "https://tw.news.yahoo.com/%E6%96%B0%E5%8C%97%E8%80%81%E4%BA%BA%E9%80%BE50%E8%90%AC-%E4%BC%B04%E5%B9%B4%E5%BE%8C%E9%AB%98%E9%BD%A1%E7%A4%BE%E6%9C%83-104430367.html"
+          }
+        ]
+      },
+      {
+        "title": "續推公共托老中心",
+        "cat": "社福",
+        "promise": "2014 年公報提出利用閒置空間設公共托老中心。",
+        "result": "新北市在本任陸續增設公共托老中心，市府記載 2018 年 7 月康園啟用時為第 35 家。",
+        "s": "ok",
+        "pre": true,
+        "ps": "自提",
+        "promiseSrc": [
+          {
+            "label": "2014 年新北市選舉公報｜第 3 號朱立倫",
+            "url": "https://web.cec.gov.tw/api/file/c0a208ba-888a-4b2b-8691-e7744c5918fa.pdf"
+          }
+        ],
+        "con": [
+          "第 35 家是否都是本任所設？【複查：不成立。公報已將其列為選前推動中的措施，35 家是累計。尚未用第二個來源交叉查證相同家數。】"
+        ],
+        "src": [
+          {
+            "label": "新北市社會局｜2018 年第 35 家公共托老中心",
+            "url": "https://www.sw.ntpc.gov.tw/home.jsp?dataserno=201807160019&id=107&mcustomize=news_view.jsp&mserno=201711200001&parentpath=0%2C5"
+          },
+          {
+            "label": "新北市政府｜2018 年柴埕中心開幕",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=201808310007&id=28"
+          }
+        ]
+      },
+      {
+        "title": "續推簡易都更",
+        "cat": "住宅",
+        "promise": "2014 年公報列出以簡易都更簡化行政流程及推動老屋重建。",
+        "result": "首案汐止新峰段在選前動土，於 2017 年 5 月完工。",
+        "s": "ok",
+        "pre": true,
+        "ps": "自提",
+        "promiseSrc": [
+          {
+            "label": "2014 年新北市選舉公報｜第 3 號朱立倫",
+            "url": "https://web.cec.gov.tw/api/file/c0a208ba-888a-4b2b-8691-e7744c5918fa.pdf"
+          }
+        ],
+        "con": [
+          "首案完工能否證明全市普遍加速？【複查：仍無法判斷。市府資料可核對個案完工及制度施行，仍缺其他案件平均審查及施工時間。尚未用第二個來源交叉查證。】"
+        ],
+        "src": [
+          {
+            "label": "新北市政府｜2017 年首案完工",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=201705030009&id=28&mcustomize=news_view.jsp&parentpath=0%2C6%2C27"
+          },
+          {
+            "label": "新北市政府｜2014 年第二案動土",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=201405140025&id=28&mcustomize=news_view.jsp&parentpath=0%2C6%2C27"
           }
         ]
       }
