@@ -2801,7 +2801,7 @@ const people = [
     "region": "臺北市",
     "party": "無黨籍",
     "term": "2018-12-25 至 2022-12-24",
-    "note": "任期查核進行中，分數依已查核的承諾計算。",
+    "note": "本頁分數依已收錄並判定的承諾計算，競選來源仍須確認涵蓋範圍。",
     "official": null,
     "bulletin": {
       "label": "2018 年臺北市市長選舉公報",
@@ -2820,40 +2820,7 @@ const people = [
           "url": "https://www.youtube.com/watch?v=6UklmNcUET0"
         }
       ],
-      "additionalPledges": [
-        {
-          "section": "銀髮照顧",
-          "title": "建立長者共餐據點",
-          "promiseSource": {
-            "label": "2018 年臺北市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "銀髮照顧",
-          "title": "增設日照中心",
-          "promiseSource": {
-            "label": "2018 年臺北市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "友善幼托",
-          "title": "擴展平價的社區型托育",
-          "promiseSource": {
-            "label": "2018 年臺北市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "綠能交通",
-          "title": "推動幹線公車",
-          "promiseSource": {
-            "label": "2018 年臺北市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        }
-      ]
+      "additionalPledges": []
     },
     "items": [
       {
@@ -3099,6 +3066,122 @@ const people = [
             "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MjAyMeacrOW4gueSsOWig%2BS%2Fneitt%2BioiOeVq%2BWft%2BihjOaIkOaenCjlrprnqL8pLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzYzL3JlbGZpbGUvNDExNDUvODQ5MTcxMS85NzhkMjQxMC1mMjUwLTQ1N2EtYmI2ZC1hMTQ2ODM1ZWUxZWIucGRm"
           }
         ]
+      },
+      {
+        "title": "建立長者共餐據點",
+        "cat": "社福",
+        "s": "ok",
+        "ps": "自提",
+        "pre": true,
+        "promise": "2018 年競選政見「銀髮照顧」提出建立長者共餐據點。",
+        "result": "社會局在社區持續開辦定點共餐，並提供各行政區聯繫資訊。",
+        "con": [
+          "市府是否於本任才設據點？【複查：不成立。市府和研究記載自 2005 年開始；本任措施屬續辦。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺北市社會局｜據點與沿革",
+            "url": "https://dosw.gov.taipei/News_Content.aspx?n=222C9779823FA161&s=10DED4DB1CD357DC&sms=E2A8B6B533500CB0"
+          },
+          {
+            "label": "實務研究｜2018 年前已有定點共餐",
+            "url": "https://ntupoli.s3.amazonaws.com/wp-content/uploads/2018/07/finalP05322022.pdf"
+          }
+        ]
+      },
+      {
+        "title": "增設日照中心",
+        "cat": "長照",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「銀髮照顧」提出增設日照中心。",
+        "result": "臺北任內採公有地及社宅低樓層等增設日間照顧中心，社會局並放寬試辦補助。",
+        "con": [
+          "可否把規劃至 2022 年設 38 所當成完成數？【複查：不能。議會報告區分目標、不同年度既有中心與收托量。本條確認增設工作，缺同一截止日的逐處驗收數。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺北市議會｜社會局日照計畫",
+            "url": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTMwM%2BWumuacn%2BWkp%2Bacg%2Bekvuacg%2BWxgOW3peS9nOWgseWRii5wZGY%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTgwMDYvODE2OTgyOS84MTcyYzk4Yi0wYTU3LTRjZWUtODNkNi1kMzg0NzM5Mjk5Y2UucGRm"
+          },
+          {
+            "label": "臺北市議會｜增加場地與服務量能",
+            "url": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTMwM%2BWumuacn%2BWkp%2Bacg%2Bekvuacg%2BWxgOW3peS9nOWgseWRii5wZGY%3D&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTgwMDYvODE2OTgyOS84MTcyYzk4Yi0wYTU3LTRjZWUtODNkNi1kMzg0NzM5Mjk5Y2UucGRm"
+          }
+        ]
+      },
+      {
+        "title": "擴展平價的社區型托育",
+        "cat": "托育",
+        "s": "ok",
+        "ps": "自提",
+        "pre": true,
+        "promise": "2018 年競選政見「友善幼托」提出擴展平價的社區型托育。",
+        "result": "臺北市年鑑記錄 2021 年有 55 處社區公共托育家園，提供 660 名收托名額。",
+        "con": [
+          "家園能否與公辦民營托嬰中心直接合併？【複查：兩者分列。年鑑及開放統計另列托嬰中心等項目；本條使用社區家園口徑。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺北市年鑑｜家園及收托量",
+            "url": "https://www-ws.gov.taipei/001/Upload/430/relfile/41653/9059446/223ff0e1-de89-43a2-a8fb-9ad6cdfb349c.pdf"
+          },
+          {
+            "label": "臺北市開放資料｜托育業務分項",
+            "url": "https://data.taipei/dataset/detail?id=3b5e6458-bef8-4ab2-92dd-a619edbe676e"
+          }
+        ]
+      },
+      {
+        "title": "推動幹線公車",
+        "cat": "交通",
+        "s": "ok",
+        "ps": "自提",
+        "pre": true,
+        "promise": "2018 年競選政見「綠能交通」提出推動幹線公車。",
+        "result": "臺北幹線公車於 2017 年先推五線，2018 年 4 月再增十一線，合計十六線，列入任內既有路網。",
+        "con": [
+          "是否為連任後首創？【複查：不成立。兩階段都早於選舉，市府分列路網及運量。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺北市政府｜路網與上路日期",
+            "url": "https://dot.gov.taipei/News_Content.aspx?n=D739A9F6B5C0AB95&s=A20B3C4C20D52D4A&sms=72544237BBE4C5F6"
+          },
+          {
+            "label": "臺北市公運處｜幹線定位",
+            "url": "https://dot.gov.taipei/News_Content.aspx?n=D739A9F6B5C0AB95&s=6D3EE31152FDB8D2&sms=72544237BBE4C5F6"
+          }
+        ]
       }
     ]
   },
@@ -3110,7 +3193,7 @@ const people = [
     "region": "新北市",
     "party": "中國國民黨",
     "term": "2018-12-25 至 2022-12-24",
-    "note": "任期查核進行中，分數依已查核的承諾計算。",
+    "note": "本頁分數依已收錄並判定的承諾計算，競選來源仍須確認涵蓋範圍。",
     "official": null,
     "bulletin": {
       "label": "2018 年新北市市長選舉公報",
@@ -3124,66 +3207,7 @@ const people = [
       "title": "2018 競選政見｜侯友宜",
       "summary": "已確認 9 項承諾的競選來源，實績依下方查核進度顯示。 回查選前發表及報導後，仍待取得完整競選官網或白皮書。",
       "sources": [],
-      "additionalPledges": [
-        {
-          "section": "選前公開宣示",
-          "title": "增加社會住宅",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://www.cna.com.tw/news/aloc/201810280164.aspx"
-          }
-        },
-        {
-          "section": "2018/08/17 都更三箭發表",
-          "title": "以捷運站周邊為都市更新重點",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://www.cna.com.tw/news/aloc/201808170131.aspx"
-          }
-        },
-        {
-          "section": "2018/08/17 都更三箭發表",
-          "title": "推動各行政區主要幹道沿線都更",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://www.cna.com.tw/news/aloc/201808170131.aspx"
-          }
-        },
-        {
-          "section": "2018/10/03 青春山海線發表",
-          "title": "串聯淡水至三貂角的北海岸綠能旅遊",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://www.cna.com.tw/news/aloc/201810030235.aspx"
-          }
-        },
-        {
-          "section": "2018/10/03 青春山海線發表",
-          "title": "逐步在景點公有停車場設置充電站",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://www.cna.com.tw/news/aloc/201810030235.aspx"
-          }
-        },
-        {
-          "section": "2018 年教育政見受訪",
-          "title": "建立可供家長線上查詢收托量的托育管理平台",
-          "question": "查現行與歷年系統上線、公開欄位及收托資訊。",
-          "promiseSource": {
-            "label": "國語日報｜2018/10/11 新北市長候選人教育政見",
-            "url": "https://www.mdnkids.com/search_content.asp?Serial_NO=+109253"
-          }
-        },
-        {
-          "section": "2018 年教育政見受訪",
-          "title": "升級中小學校園網路",
-          "question": "核對學校涵蓋率、網速指標及中央補助項目。",
-          "promiseSource": {
-            "label": "國語日報｜2018/10/11 新北市長候選人教育政見",
-            "url": "https://www.mdnkids.com/search_content.asp?Serial_NO=+109253"
-          }
-        }
-      ]
+      "additionalPledges": []
     },
     "items": [
       {
@@ -3377,6 +3401,219 @@ const people = [
             "url": "https://www.cna.com.tw/news/aloc/202207280112.aspx"
           }
         ]
+      },
+      {
+        "title": "增加社會住宅",
+        "cat": "住宅",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「選前公開宣示」提出增加社會住宅。",
+        "result": "任內增加可入住社宅，新店央北社宅於 2020 年起提供住戶入住及公共服務。",
+        "con": [
+          "可否把當初規劃戶數全部算為可入住？【複查：不能。規劃及完工預估與實際入住案例口徑不同；本項確認有新增交付。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/aloc/201810280164.aspx"
+          }
+        ],
+        "src": [
+          {
+            "label": "新北市政府｜前期及規劃供給",
+            "url": "https://pip.moi.gov.tw/Upload/File/SocialHousing/Report/105%E5%B9%B4%E5%BA%A6%20%E8%87%BA%E5%8D%97%E5%B8%82%E9%96%92%E7%BD%AE%E5%85%AC%E6%9C%89%E6%88%BF%E8%88%8D%E8%BD%89%E5%9E%8B%E7%A4%BE%E6%9C%83%E4%BD%8F%E5%AE%85%E5%85%88%E6%9C%9F%E8%A6%8F%E5%8A%83%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
+          },
+          {
+            "label": "新北市政府｜央北社宅啟用後情形",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=202208210005&id=28"
+          },
+          {
+            "label": "新北市城鄉局｜入住與徵選",
+            "url": "https://www.planning.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=dc2e355dbbe92a6d4001594d9126ce66&id=21"
+          }
+        ]
+      },
+      {
+        "title": "以捷運站周邊為都市更新重點",
+        "cat": "住宅",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「2018/08/17 都更三箭發表」提出以捷運站周邊為都市更新重點。",
+        "result": "新北都更第一箭在 2019 年公告第一階段 21 處捷運場站周邊細部計畫，並擴展適用範圍到其他捷運及火車站。",
+        "con": [
+          "公告的場站數可否等同完成都更的場站？【複查：不能。數字是適用都更措施的地區，不是已完工案件。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/aloc/201808170131.aspx"
+          }
+        ],
+        "src": [
+          {
+            "label": "新北市政府｜場站周邊計畫審議",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=dab21671877b365b34142f3fbff74bc3&id=e8ca970cde5c00e1"
+          },
+          {
+            "label": "新北市政府｜公告及擴大範圍",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=a1800ff1259f77bba0691bd1673d19e7&id=e8ca970cde5c00e1"
+          }
+        ]
+      },
+      {
+        "title": "推動各行政區主要幹道沿線都更",
+        "cat": "住宅",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「2018/08/17 都更三箭發表」提出推動各行政區主要幹道沿線都更。",
+        "result": "新北都更第二箭把主要幹道沿線列為優化範圍，以容積加給、重建和整建維護推進。",
+        "con": [
+          "既有容積指引是否等同各區幹道已完成改造？【複查：不能。政策適用及完成是不同階段，且後續跨街廊 2.0 為額外措施。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/aloc/201808170131.aspx"
+          }
+        ],
+        "src": [
+          {
+            "label": "新北市都市更新資料｜第二箭實施方式",
+            "url": "https://www.uro.ntpc.gov.tw/Uploads/PageServiceFileGroup/2024-10/2ae50196-ae4d-4d81-8a5e-6ab3b2416c48.pdf"
+          },
+          {
+            "label": "新北市政府｜任內多元都更核准",
+            "url": "https://www.ur.org.tw/upload/publish/95%E6%9C%9F%E9%83%BD%E5%B8%82%E6%9B%B4%E6%96%B0%E7%B0%A1%E8%A8%8A%E6%8E%92%E7%89%88-final.pdf"
+          }
+        ]
+      },
+      {
+        "title": "串聯淡水至三貂角的北海岸綠能旅遊",
+        "cat": "觀光",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「2018/10/03 青春山海線發表」提出串聯淡水至三貂角的北海岸綠能旅遊。",
+        "result": "新北透過青春山海線推動北岸、東北角綠色旅遊，三貂嶺生態友善隧道於 2022 年改為自行車通行。",
+        "con": [
+          "單一隧道是否等同淡水到三貂角全程形成綠色交通網？【複查：不能。隧道屬實際交付項目，但全程轉乘與充電覆蓋仍缺一覽。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/aloc/201810030235.aspx"
+          }
+        ],
+        "src": [
+          {
+            "label": "中央社｜候選人綠色旅遊發表",
+            "url": "https://www.cna.com.tw/news/aloc/201810030235.aspx"
+          },
+          {
+            "label": "新北市政府｜跨縣市交通方案",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=201901030006&id=28&mcustomize=news_view.jsp&parentpath=0%2C6%2C27"
+          },
+          {
+            "label": "新北市觀光資料｜隧道已開放",
+            "url": "https://tip.railway.gov.tw/tra-tip-web/tip/file/80573869-d2d9-442a-a204-ee9afb76dbae"
+          }
+        ]
+      },
+      {
+        "title": "逐步在景點公有停車場設置充電站",
+        "cat": "交通",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「2018/10/03 青春山海線發表」提出逐步在景點公有停車場設置充電站。",
+        "result": "金山等北海岸景點已闢建智慧公有停車場。另有公有停車場充電管理與安全措施，但尚缺首任全部景點的充電樁清單。",
+        "con": [
+          "建置智慧停車場是否必然在同一時間交付充電樁？【複查：不成立。啟用與充電設備需分列，現有資料可確認部分建置，不能替代充電設備驗收。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/aloc/201810030235.aspx"
+          }
+        ],
+        "src": [
+          {
+            "label": "新北市施政成果網｜金山停車場啟用",
+            "url": "https://wedid.ntpc.gov.tw/Governance/Detail/2RBP24pZlZkz"
+          },
+          {
+            "label": "新北市交通局｜啟用及設施",
+            "url": "https://www.traffic.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=60f467845de255cb71777891b4bf5680&id=54fa46e9e522dde4"
+          },
+          {
+            "label": "新北市政府｜充電服務平台",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=202408230058&id=28"
+          }
+        ]
+      },
+      {
+        "title": "建立可供家長線上查詢收托量的托育管理平台",
+        "cat": "托育",
+        "s": "part",
+        "ps": "口頭",
+        "pre": true,
+        "promise": "2018 年競選政見「2018 年教育政見受訪」提出建立可供家長線上查詢收托量的托育管理平台。",
+        "result": "新北育兒資訊網於 2018 年 11 月已上線，任內延續托育服務資訊及公托線上報名。",
+        "con": [
+          "家長是否可查所有據點即時可收名額？【複查：仍無法判斷。市府說明公開資訊與報名功能，未見同時提供各中心即時空缺名額的歷史畫面或資料。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "國語日報｜2018/10/11 新北市長候選人教育政見",
+            "url": "https://www.mdnkids.com/search_content.asp?Serial_NO=+109253"
+          }
+        ],
+        "src": [
+          {
+            "label": "新北市施政成果網｜育兒資訊網功能",
+            "url": "https://wedid.ntpc.gov.tw/Governance/Detail/R65ZPjBqPMbA"
+          },
+          {
+            "label": "新北市政府｜2022 年公托現場服務",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=202201150002&id=28"
+          }
+        ]
+      },
+      {
+        "title": "升級中小學校園網路",
+        "cat": "教育",
+        "s": "ok",
+        "ps": "口頭",
+        "pre": false,
+        "promise": "2018 年競選政見「2018 年教育政見受訪」提出升級中小學校園網路。",
+        "result": "新北市及電信業者於 2022 年 12 月完成 310 所市立高中職、國中小 2G 光纖校園網路布建。",
+        "con": [
+          "2G 是否等同每間教室實測都達 2G？【複查：不是。這是校園骨幹布建規格，室內 Wi-Fi 使用另受設備及連線情況影響。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "國語日報｜2018/10/11 新北市長候選人教育政見",
+            "url": "https://www.mdnkids.com/search_content.asp?Serial_NO=+109253"
+          }
+        ],
+        "src": [
+          {
+            "label": "新北市教育局｜310 校光纖建置",
+            "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=202212120019&id=28"
+          },
+          {
+            "label": "中央社｜合作及驗證紀錄",
+            "url": "https://www.cna.com.tw/news/aloc/202212120094.aspx"
+          }
+        ]
       }
     ]
   },
@@ -3388,7 +3625,7 @@ const people = [
     "region": "桃園市",
     "party": "民主進步黨",
     "term": "2018-12-25 至 2022-12-24",
-    "note": "任期查核進行中，分數依已查核的承諾計算。",
+    "note": "本頁分數依已收錄並判定的承諾計算，競選來源仍須確認涵蓋範圍。",
     "official": null,
     "bulletin": {
       "label": "2018 年桃園市市長選舉公報",
@@ -3402,40 +3639,7 @@ const people = [
       "title": "2018 競選政見｜鄭文燦",
       "summary": "已確認 12 項承諾的競選來源，實績依下方查核進度顯示。",
       "sources": [],
-      "additionalPledges": [
-        {
-          "section": "第 4 項",
-          "title": "興辦公有民營市立醫院",
-          "promiseSource": {
-            "label": "2018 年桃園市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "第 4 項",
-          "title": "增設各生活圈的親子館",
-          "promiseSource": {
-            "label": "2018 年桃園市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "第 6 項",
-          "title": "增加共融式遊戲設施",
-          "promiseSource": {
-            "label": "2018 年桃園市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "第 12 項",
-          "title": "完成原住民實驗高中",
-          "promiseSource": {
-            "label": "2018 年桃園市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        }
-      ]
+      "additionalPledges": []
     },
     "items": [
       {
@@ -3669,6 +3873,121 @@ const people = [
             "url": "https://www.cna.com.tw/news/ahel/202201250108.aspx"
           }
         ]
+      },
+      {
+        "title": "興辦公有民營市立醫院",
+        "cat": "醫療",
+        "s": "no",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「第 4 項」提出興辦公有民營市立醫院。",
+        "result": "未查得市立醫院在鄭文燦第二任開工或營運。議會後續文件記載市立醫院選址綜合評估於 2024 年底才完成，2025 年宣布選定用地。",
+        "con": [
+          "桃園醫院或其他既有醫院能否列為新設市立醫院？【複查：不能。市立醫院另有選址評估，既有桃園醫院另屬衛福部。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "桃園市議會｜市立醫院選址及日期",
+            "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=5qGD5ZyS5biC6K2w5pyD56ysM%2BWxhuesrDbmrKHlrprmnJ%2FmnIPooZvnlJ%2FlsYDlt6XkvZzloLHlkYoucGRm&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzc5MjEvMTU4Mzc3NS9lYWRkOGE4My03MTdjLTRlNDctYWVjZS0xYjIzOGI1ZjYzOTgucGRm"
+          },
+          {
+            "label": "中央社｜既有衛福部桃園醫院背景",
+            "url": "https://www.cna.com.tw/news/aloc/202102220202.aspx"
+          }
+        ]
+      },
+      {
+        "title": "增設各生活圈的親子館",
+        "cat": "育兒",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「第 4 項」提出增設各生活圈的親子館。",
+        "result": "桃園在第二任增加親子館，任內市府公布全市已有 21 家，另有 10 家規劃中。",
+        "con": [
+          "規劃中的 10 家可否列入已開館？【複查：不成立。市府分列 21 家及 10 家規劃；社會局統計也依實際場館逐年列數。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "桃園市政府｜21 家及規劃數",
+            "url": "https://n.yam.com/Article/20220811789081"
+          },
+          {
+            "label": "桃園市社會局｜親子館年度統計",
+            "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=5qGD5ZyS5biC6Kaq5a2Q6aSo5pyN5YuZ5qaC5rOB57Wx6KiILnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTgzL3JlbGZpbGUvMjA0NDYvMTU4ODU5NC9kYWJhNWUzZi1lM2MyLTRkMDgtYTRkYS1iNGRjYzBiM2RhZWIucGRm"
+          }
+        ]
+      },
+      {
+        "title": "增加共融式遊戲設施",
+        "cat": "公園",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「第 6 項」提出增加共融式遊戲設施。",
+        "result": "桃園市任內新開放大溪埔頂、楊梅頭重溪柚子、大園書法等共融遊戲空間。",
+        "con": [
+          "共融遊具開放是否表示桃園每個行政區都有場地？【複查：不能。議會資料列出特定已交付地點，本條查核增設措施。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "桃園市政府｜共融公園推動報告",
+            "url": "https://ws.tycg.gov.tw/Download.ashx?n=56ysMjY15qyh5biC5pS%2F5pyD6K2w57SA6YyEMTA5MDQyOS5wZGY%3D&u=LzAwMS9VcGxvYWQvMS9SZWxGaWxlLzc5MjUvNTE3MzMwL%2BesrDI2NeasoeW4guaUv%2Bacg%2BitsOe0gOmMhDEwOTA0MjkucGRm"
+          },
+          {
+            "label": "桃園市議會｜個別工程進度",
+            "url": "https://ws.tycg.gov.tw/Download.ashx?icon=..pdf&n=56ysNOasoeWumuacn%2Bacg%2BW3peWLmeWxgOW3peS9nOWgseWRii5wZGY%3D&u=LzAwMS9VcGxvYWQvMS9SZWxGaWxlLzc5MjEvMjg4MzQwL%2BesrDTmrKHlrprmnJ%2FmnIPlt6Xli5nlsYDlt6XkvZzloLHlkYoucGRm"
+          }
+        ]
+      },
+      {
+        "title": "完成原住民實驗高中",
+        "cat": "教育",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「第 12 項」提出完成原住民實驗高中。",
+        "result": "市立羅浮高中完成新校設置與招生，延續原住民族實驗高中籌備案。",
+        "con": [
+          "是否由本任首創？【複查：不成立。校史記載前身籌備處成立於 2013 年，本任成果為校舍與招生。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "羅浮高中｜設校沿革",
+            "url": "https://www.lfsh.tyc.edu.tw/home?cid=78"
+          },
+          {
+            "label": "羅浮高中校務資料｜校區與籌備",
+            "url": "https://www.lfsh.tyc.edu.tw/ischool/rfile/71436482dd336a47913b08bb41b4be3e"
+          }
+        ]
       }
     ]
   },
@@ -3680,7 +3999,7 @@ const people = [
     "region": "臺中市",
     "party": "中國國民黨",
     "term": "2018-12-25 至 2022-12-24",
-    "note": "目前分數依已查核的承諾計算。",
+    "note": "本頁分數依已收錄並判定的承諾計算，競選來源仍須確認涵蓋範圍。",
     "official": null,
     "bulletin": {
       "label": "2018 年臺中市市長選舉公報",
@@ -3694,40 +4013,7 @@ const people = [
       "title": "2018 競選政見｜盧秀燕",
       "summary": "已確認 11 項承諾的競選來源，實績依下方查核進度顯示。",
       "sources": [],
-      "additionalPledges": [
-        {
-          "section": "陽光政治",
-          "title": "公開可依法提供的市政資訊及合作備忘錄",
-          "promiseSource": {
-            "label": "2018 年臺中市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "活水經濟",
-          "title": "制定財稅優惠自治條例",
-          "promiseSource": {
-            "label": "2018 年臺中市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "幸福宜居城",
-          "title": "新設兒童安全及教育委員會",
-          "promiseSource": {
-            "label": "2018 年臺中市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "幸福宜居城",
-          "title": "增設國民運動中心",
-          "promiseSource": {
-            "label": "2018 年臺中市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        }
-      ]
+      "additionalPledges": []
     },
     "items": [
       {
@@ -3942,6 +4228,125 @@ const people = [
             "url": "https://www.news.taichung.gov.tw/media/445420/%E6%BC%BE%E5%8F%B0%E4%B8%AD6%E6%9C%88_%E9%9B%BB%E5%AD%90%E6%9B%B8_%E5%AE%98%E7%B6%B2.pdf"
           }
         ]
+      },
+      {
+        "title": "公開可依法提供的市政資訊及合作備忘錄",
+        "cat": "政府治理",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「陽光政治」提出公開可依法提供的市政資訊及合作備忘錄。",
+        "result": "臺中市政府在官網設立合作備忘錄專區，並於議會會期公開可提供的專案報告。",
+        "con": [
+          "是否每項承諾公開的文件都可審閱？【複查：仍無法判斷。市府資料證實有專區及公開作業，缺簽署清冊與頁面逐項比對。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺中市政府｜議會專案報告公開",
+            "url": "https://www.taichung.gov.tw/1258203/post"
+          },
+          {
+            "label": "臺中市議會｜合作備忘錄專區",
+            "url": "https://www.taichung.gov.tw/media/429879/%E8%87%BA%E4%B8%AD%E5%B8%82%E8%AD%B0%E6%9C%83%E7%AC%AC3%E5%B1%86%E7%AC%AC1%E6%AC%A1%E5%AE%9A%E6%9C%9F%E6%9C%83%E6%96%BD%E6%94%BF%E5%A0%B1%E5%91%8A.pdf"
+          }
+        ]
+      },
+      {
+        "title": "制定財稅優惠自治條例",
+        "cat": "產業",
+        "s": "no",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「活水經濟」提出制定財稅優惠自治條例。",
+        "result": "市府盤點法令後向議會說明，缺乏制定財稅投資優惠自治條例的法源，改以其他財稅措施回應。",
+        "con": [
+          "公告地價調降及地方稅延期能否當作制定該條例？【複查：不能。議會答覆列為彼此不同的方式。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺中市議會｜競選承諾質詢",
+            "url": "https://www.tccc.gov.tw/pic/DocCouncil/15828191261765%282%29.pdf"
+          },
+          {
+            "label": "臺中市議會｜缺乏法源及替代措施",
+            "url": "https://www.rdec.taichung.gov.tw/media/645208/109%E5%B9%B412%E6%9C%88%E5%88%97%E7%AE%A1%E6%A1%88%E4%BB%B6%E6%9C%88%E5%A0%B1.pdf"
+          }
+        ]
+      },
+      {
+        "title": "新設兒童安全及教育委員會",
+        "cat": "教育",
+        "s": "na",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「幸福宜居城」提出新設兒童安全及教育委員會。",
+        "result": "市長任內曾向議會表示考慮把現有機制轉型，市府亦公布兒少福利與權益保障促進委員會名單。",
+        "con": [
+          "可否用既有兒少委員會證明新設的「兒童安全及教育委員會」？【複查：仍無法判斷。欠缺組織規程、生效日或改制後會議紀錄，兩名稱不得互相替代。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺中市議會｜改制說明",
+            "url": "https://www.tccc.gov.tw/pic/DocCouncil/15828191261765%282%29.pdf"
+          },
+          {
+            "label": "臺中市政府｜既有兒少委員會",
+            "url": "https://www.society.taichung.gov.tw/media/1368128/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%85%92%E7%AB%A5%E5%8F%8A%E5%B0%91%E5%B9%B4%E7%A6%8F%E5%88%A9%E8%88%87%E6%AC%8A%E7%9B%8A%E4%BF%9D%E9%9A%9C%E4%BF%83%E9%80%B2%E5%A7%94%E5%93%A1%E6%9C%83%E7%AC%AC8%E5%B1%86%E5%A7%94%E5%93%A1%E5%90%8D%E5%96%AE-1150128%E6%9B%B4%E6%96%B0.pdf"
+          }
+        ]
+      },
+      {
+        "title": "增設國民運動中心",
+        "cat": "運動",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「幸福宜居城」提出增設國民運動中心。",
+        "result": "盧秀燕首任臺中有新增營運的國民運動中心，例如潭子國民暨兒童運動中心。",
+        "con": [
+          "任內是否所有場館都由本屆首度規劃？【複查：不能。前任預算已列興建運動中心。個案交付必須與選前整體計畫分開。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "TVBS｜潭子中心開幕",
+            "url": "https://news.tvbs.com.tw/life/1645939"
+          },
+          {
+            "label": "臺中市政府｜場館營運",
+            "url": "https://www.taichung.gov.tw/8868/8872/9962/2230977"
+          },
+          {
+            "label": "臺中市預算案｜選前計畫",
+            "url": "https://www.dbas.taichung.gov.tw/media/354565/%E7%94%B21-108%E5%B9%B4%E5%BA%A6%E5%9C%B0%E6%96%B9%E7%B8%BD%E7%AE%97%E6%A1%88%E7%B8%BD%E8%AA%AA%E6%98%8E-%E5%BD%A9%E8%89%B2%E5%88%97%E5%8D%B0.pdf"
+          }
+        ]
       }
     ]
   },
@@ -3953,7 +4358,7 @@ const people = [
     "region": "臺南市",
     "party": "民主進步黨",
     "term": "2018-12-25 至 2022-12-24",
-    "note": "任期查核進行中，分數依已查核的承諾計算。",
+    "note": "本頁分數依已收錄並判定的承諾計算，競選來源仍須確認涵蓋範圍。",
     "official": null,
     "bulletin": {
       "label": "2018 年臺南市市長選舉公報",
@@ -3967,56 +4372,7 @@ const people = [
       "title": "2018 競選政見｜黃偉哲",
       "summary": "已確認 12 項承諾的競選來源，實績依下方查核進度顯示。",
       "sources": [],
-      "additionalPledges": [
-        {
-          "section": "市政革新",
-          "title": "公開標案與審查委員",
-          "promiseSource": {
-            "label": "2018 年臺南市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "市政革新",
-          "title": "成立智慧城市辦公室並設資訊長",
-          "promiseSource": {
-            "label": "2018 年臺南市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "市政革新",
-          "title": "定期直播市政報告及回應市民提問",
-          "promiseSource": {
-            "label": "2018 年臺南市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "產業經濟",
-          "title": "建置陸海空 AI 無人載具示範場域",
-          "promiseSource": {
-            "label": "2018 年臺南市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "基礎設施",
-          "title": "設置生態滯洪公園",
-          "promiseSource": {
-            "label": "2018 年臺南市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "希望家園",
-          "title": "增設弱勢優先的公立幼兒園",
-          "promiseSource": {
-            "label": "2018 年臺南市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        }
-      ]
+      "additionalPledges": []
     },
     "items": [
       {
@@ -4198,6 +4554,183 @@ const people = [
             "url": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=7648843"
           }
         ]
+      },
+      {
+        "title": "公開標案與審查委員",
+        "cat": "行政",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「市政革新」提出公開標案與審查委員。",
+        "result": "採購資訊依政府電子採購制度公開，但臺南市採購稽核案例仍指出部分委員名單未依規定處理。",
+        "con": [
+          "是否全面公開所有標案及審查委員？【複查：不成立。法規有個案例外，且地方稽核列出實務缺失，不能以中央平台存在證明臺南全部符合。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺南市採購稽核｜公開與保密義務個案",
+            "url": "https://buyflow.tainan.gov.tw/admin/file/admin03_20220222101819.pdf"
+          },
+          {
+            "label": "選舉資料索引｜承諾文義及出處",
+            "url": "https://taiwanvotes.tw/%E5%80%99%E9%81%B8%E4%BA%BA/?n=%E9%BB%83%E5%81%89%E5%93%B2"
+          }
+        ]
+      },
+      {
+        "title": "成立智慧城市辦公室並設資訊長",
+        "cat": "行政",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「市政革新」提出成立智慧城市辦公室並設資訊長。",
+        "result": "臺南市於 2019 年 2 月函頒智慧城市辦公室相關規範，處理跨局處試驗。",
+        "con": [
+          "辦公室成立是否也確認設有獨立資訊長？【複查：仍無法判斷。施政總報告可證明辦公室，缺資訊長正式職務任命及權責。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺南市議會｜2019 施政報告",
+            "url": "https://w3fs.tainan.gov.tw/Download.ashx?n=5biC6K2w5pyD56ysM%2BWxhuesrDLmrKHluILplbfmlr3mlL%2FnuL3loLHlkYoo5pu46Z2i5aCx5ZGKKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzEzNzA2LzQyOTg4NTEvZDczMmIwZTQtYzg2ZS00M2U1LWE4ZWUtYTkwNmM5NDFlOGQwLnBkZg%3D%3D"
+          },
+          {
+            "label": "臺南市議會｜資訊長設置質詢",
+            "url": "https://www.tncc.gov.tw/2019/warehouse/K20000/rec0507-%2827%29%E5%91%82%E7%B6%AD%E8%83%A4%E3%80%81%E9%83%AD%E9%B4%BB%E5%84%80%E3%80%81%E9%84%AD%E4%BD%B3%E6%AC%A3%28%E8%81%AF%E5%90%88%29.pdf"
+          }
+        ]
+      },
+      {
+        "title": "定期直播市政報告及回應市民提問",
+        "cat": "行政",
+        "s": "na",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「市政革新」提出定期直播市政報告及回應市民提問。",
+        "result": "臺南市議會任內可公開收看部分市政總質詢直播。",
+        "con": [
+          "議會質詢直播是否等同市府定期直播市政報告且即時回應市民？【複查：仍無法判斷。尚缺市府直播節目表、固定頻率及市民提問回覆紀錄。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "今傳媒｜2021 年議會直播",
+            "url": "https://n.yam.com/Article/20211015392179"
+          },
+          {
+            "label": "臺南市議會｜市長施政報告",
+            "url": "https://w3fs.tainan.gov.tw/Download.ashx?n=5biC6K2w5pyD56ysM%2BWxhuesrDHmrKHluILplbfmlr3mlL%2FnuL3loLHlkYoo5Y%2Bj6aCt5aCx5ZGKKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzk5ODgvMzc1MzI4Mi8xMjMyZDhiMi0zYjMzLTQ1N2EtODkwYS00ZDE0ODQ2MzkyMTMucGRm"
+          }
+        ]
+      },
+      {
+        "title": "建置陸海空 AI 無人載具示範場域",
+        "cat": "科技",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「產業經濟」提出建置陸海空 AI 無人載具示範場域。",
+        "result": "任內啟動沙崙自駕車測試示範，運河無人清潔船曾辦前期規劃。",
+        "con": [
+          "陸、海、空是否都具實際運作的場域？【複查：仍缺三域逐處測試與驗收。施政報告清楚區分沙崙實驗室與水域規劃。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺南市議會｜陸海空推動情形",
+            "url": "https://w3fs.tainan.gov.tw/Download.ashx?n=5biC6K2w5pyD56ysM%2BWxhuesrDLmrKHluILplbfmlr3mlL%2FnuL3loLHlkYoo5pu46Z2i5aCx5ZGKKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzEzNzA2LzQyOTg4NTEvZDczMmIwZTQtYzg2ZS00M2U1LWE4ZWUtYTkwNmM5NDFlOGQwLnBkZg%3D%3D"
+          },
+          {
+            "label": "臺南市府刊物｜自駕公車示範",
+            "url": "https://w3fs.tainan.gov.tw/001/Upload/22/ebook/ebook_448389/pdf/full.pdf"
+          }
+        ]
+      },
+      {
+        "title": "設置生態滯洪公園",
+        "cat": "防洪",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「基礎設施」提出設置生態滯洪公園。",
+        "result": "臺南在任內推動滯洪設施與生態休閒空間，如安定蘇厝滯洪池，並持續增設設施。",
+        "con": [
+          "公園開放是否也證實特定重現期降雨的防洪效益？【複查：不能。可核對休閒設施與工程，未有相同降雨條件下的前後比較。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺南市政府｜蘇厝生態休閒滯洪池",
+            "url": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=7909434&sms=9748"
+          },
+          {
+            "label": "臺南市議會｜任內分區工程",
+            "url": "https://w3fs.tainan.gov.tw/Download.ashx?icon=..pdf&n=5biC6K2w5pyD56ysM%2BWxhuesrDPmrKHluILplbfmlr3mlL%2FnuL3loLHlkYoo5pu46Z2i5aCx5ZGKKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzk5ODgvNzY2NjQ0Ny8yNTI4YzZmNi1hN2U3LTQwZWYtYWIyNC1mMTc5NWZmZDdmNzkucGRm"
+          }
+        ]
+      },
+      {
+        "title": "增設弱勢優先的公立幼兒園",
+        "cat": "教育",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「希望家園」提出增設弱勢優先的公立幼兒園。",
+        "result": "臺南市在 2020 年調整公幼優先入園對象，並在公共化比率偏低地區增設供給。",
+        "con": [
+          "增班數是否全為公立幼兒園？【複查：不成立。市府也計入非營利等類型，本項依實際的公幼優先入園措施與增設執行判定。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺南市政府｜公幼優先資格",
+            "url": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=7654749"
+          },
+          {
+            "label": "臺南市教育局｜低比率地區增設",
+            "url": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=7666811"
+          },
+          {
+            "label": "臺南市政府｜公共化供給口徑",
+            "url": "https://www.tainan.gov.tw/News_Content.aspx?n=16907&s=7795708"
+          }
+        ]
       }
     ]
   },
@@ -4209,7 +4742,7 @@ const people = [
     "region": "高雄市",
     "party": "中國國民黨",
     "term": "2018-12-25 至 2020-06-12",
-    "note": "目前分數依已查核的承諾計算。 2020/06/12 中選會公告罷免通過，韓國瑜解職。後續代理及補選另屬不同任期。",
+    "note": "本頁分數依已收錄並判定的承諾計算，競選來源仍須確認涵蓋範圍。 2020/06/12 中選會公告罷免通過，韓國瑜解職。後續代理及補選另屬不同任期。",
     "official": null,
     "bulletin": {
       "label": "2018 年高雄市市長選舉公報",
@@ -4228,24 +4761,7 @@ const people = [
           "url": "https://www.cna.com.tw/news/firstnews/202006125006.aspx"
         }
       ],
-      "additionalPledges": [
-        {
-          "section": "第 4 項",
-          "title": "發展醫療美容旅遊",
-          "promiseSource": {
-            "label": "2018 年高雄市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "第 5 項",
-          "title": "升級高雄軟體園區",
-          "promiseSource": {
-            "label": "2018 年高雄市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        }
-      ]
+      "additionalPledges": []
     },
     "items": [
       {
@@ -4488,6 +5004,66 @@ const people = [
             "url": "https://www.cna.com.tw/news/ahel/201901230213.aspx"
           }
         ]
+      },
+      {
+        "title": "發展醫療美容旅遊",
+        "cat": "觀光",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「第 4 項」提出發展醫療美容旅遊。",
+        "result": "高雄在 2019 年成立醫療觀光跨局處小組、與醫院及旅遊業者合作並建置網站。",
+        "con": [
+          "醫療觀光平台能否驗證美容旅遊已形成產業鏈？【複查：不能。媒體記錄美容為選前提出的方向，但缺醫美個案、營收及成長資料。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "高雄市醫療觀光｜2019 啟動及合作",
+            "url": "https://www.ttnmedia.com/?p=49714"
+          },
+          {
+            "label": "媒體追蹤｜選前醫療美容提案",
+            "url": "https://www.businesstoday.com.tw/article/category/161153/post/201905270010/"
+          }
+        ]
+      },
+      {
+        "title": "升級高雄軟體園區",
+        "cat": "產業",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2018 年競選政見「第 5 項」提出升級高雄軟體園區。",
+        "result": "高雄軟體園區二期規劃涉及經濟部、市府及中油協作，行政院到 2021 年 6 月才核定。",
+        "con": [
+          "可否用早年既有廠商投資，或 2021 年核定，認作市長任內園區完成升級？【複查：不能。原園區多年來已有進駐，二期核定時間也落在解職後。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2018 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "高雄市議會｜二期核定",
+            "url": "https://cissearch.kcc.gov.tw/Upload/Attachment/%E5%85%AC%E5%A0%B1%E8%B3%87%E6%96%99/%E9%AB%98%E9%9B%84%E5%B8%82%E8%AD%B0%E6%9C%83/41%E5%8D%B7/3%E6%9C%9F/41%E5%8D%B73%E6%9C%9F06209%E8%B5%B7%E9%A0%8106256%E8%BF%84%E9%A0%81.pdf"
+          },
+          {
+            "label": "高雄市政府｜中央地方分工",
+            "url": "https://cissearch.kcc.gov.tw/Upload/Attachment/BusinessReport/1492/780a53ae-f946-4133-9c39-8abb78dd7582.pdf"
+          },
+          {
+            "label": "中央社｜既有園區基準",
+            "url": "https://www.cna.com.tw/news/afe/201811270072.aspx"
+          }
+        ]
       }
     ]
   },
@@ -4499,7 +5075,7 @@ const people = [
     "region": "臺北市",
     "party": "無黨籍",
     "term": "2014-12-25 至 2018-12-24",
-    "note": "任期查核進行中，分數依已查核的承諾計算。",
+    "note": "本頁分數依已收錄並判定的承諾計算，競選來源仍須確認涵蓋範圍。",
     "official": null,
     "bulletin": {
       "label": "2014 年臺北市市長選舉公報",
@@ -4513,32 +5089,7 @@ const people = [
       "title": "2014 競選政見｜柯文哲",
       "summary": "已確認 10 項承諾的競選來源，實績依下方查核進度顯示。",
       "sources": [],
-      "additionalPledges": [
-        {
-          "section": "公民憲章",
-          "title": "公開市政府資訊與預算執行",
-          "promiseSource": {
-            "label": "2014 年臺北市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/01%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "競選教育與托育政見",
-          "title": "高中與鄰近大學建立策略聯盟",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://npost.tw/archives/11574"
-          }
-        },
-        {
-          "section": "競選教育與托育政見",
-          "title": "建立課後照顧人員培訓班",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://npost.tw/archives/11574"
-          }
-        }
-      ]
+      "additionalPledges": []
     },
     "items": [
       {
@@ -4747,6 +5298,102 @@ const people = [
           {
             "label": "臺北市府新政白皮書｜培育及媒合",
             "url": "https://www-ws.gov.taipei/Download.ashx?n=5p%2BvUOaWsOaUv%2BeZveearuabuGNoNC0zX%2BWFrOWFseikk%2BWnhuKUgOS4u%2BmhjOW8j%2BWft%2BihjOaIkOaenOihqChfNikucGRm&u=LzAwMS9VcGxvYWQvMzU4L3JlbGZpbGUvMTgwMDUvODIyODQwMi81MGFmNGUyNy0yOTM5LTQ5M2EtYmIzMC05NDU5ZDQyZjI1ZmYucGRm"
+          }
+        ]
+      },
+      {
+        "title": "公開市政府資訊與預算執行",
+        "cat": "行政",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「公民憲章」提出公開市政府資訊與預算執行。",
+        "result": "臺北在 2015 年公開 2016 年總預算資料及視覺化網站，2018 年續辦。",
+        "con": [
+          "公開預算書是否包含每項實際執行進度？【複查：不能等同。已確認總預算編列開放與網站回覆機制，仍缺同年各機關執行資料與公報承諾的完整對照。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/01%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "中央社｜總預算視覺化",
+            "url": "https://www.cna.com.tw/news/aloc/201509110409.aspx"
+          },
+          {
+            "label": "臺北市資訊局｜2018 年公開網站",
+            "url": "https://doit.gov.taipei/News_Content.aspx?n=4B2B1AB4B23E7EA8&s=FA73405CEBBBDB83&sms=72544237BBE4C5F6"
+          },
+          {
+            "label": "臺北市政府｜資料及回覆機制",
+            "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=19D3C7F08F5C0F1C&sms=72544237BBE4C5F6"
+          }
+        ]
+      },
+      {
+        "title": "高中與鄰近大學建立策略聯盟",
+        "cat": "教育",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「競選教育與托育政見」提出高中與鄰近大學建立策略聯盟。",
+        "result": "北市 2017 年已辦高中職特色發展及前瞻計畫，部分學校取得資源，後續至 2020 年有復興高中與十四所大學正式締約的證據。",
+        "con": [
+          "能否把辦理特色課程當作任內都完成策略聯盟？【複查：不能。參與特色計畫與校際締約是不同項目；目前缺首任完整締約及合作清單。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11574"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺北市政府｜第一任特色發展計畫",
+            "url": "https://www.ipc.gov.taipei/News_Content.aspx?n=B60EBD177BCC3A23&s=112DFE5FF4E93688&sms=9D0420B56DA2554E"
+          },
+          {
+            "label": "臺北市府白皮書｜政策及執行概況",
+            "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MSDlnYflhKros6rljJbpq5jkuK3ogbfilIDkuLvpoYzlvI%2Fln7fooYzmiJDmnpzooagucGRm&u=LzAwMS9VcGxvYWQvNTQ0L3JlbGZpbGUvMC83MDEwNS84NTY1ZmIzZS00ZjQyLTQ1NGEtYjE4Ni0yMTViMGE4OGVjNTkucGRm"
+          },
+          {
+            "label": "臺北市教育局｜後續實際締約",
+            "url": "https://www.doe.gov.taipei/News_Content.aspx?n=B3DDF0458F0FFC11&s=D5B85EB96AE010B4&sms=72544237BBE4C5F6"
+          }
+        ]
+      },
+      {
+        "title": "建立課後照顧人員培訓班",
+        "cat": "教育",
+        "s": "ok",
+        "ps": "自提",
+        "pre": true,
+        "promise": "2014 年競選政見「競選教育與托育政見」提出建立課後照顧人員培訓班。",
+        "result": "北市透過委託大學辦理課後照顧服務人員培訓及在職訓練，2015 年續開班。",
+        "con": [
+          "是否為首任開始的全新措施？【複查：不成立。臺北醫學大學紀錄指出 2014 年已接受教育局委訓並培訓 133 人。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11574"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺北醫學大學｜2014 與 2015 辦班",
+            "url": "https://tmubt.tmu.edu.tw/2015/09/23/2015-09-23-6022/"
+          },
+          {
+            "label": "臺北市府白皮書｜執行成果",
+            "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=NV%2FoqrLlvozlj4rlr5LmmpHlgYfnhafpoafnj63ilIDkuLvpoYzlvI%2Fln7fooYzmiJDmnpwucGRm&u=LzAwMS9VcGxvYWQvNTQ0L3JlbGZpbGUvMC83MDEwMC8zZGM2YWRjNC1hY2Y5LTQ3NzItOGNiNi0zYWQ3YzQwODVhYTcucGRm"
+          },
+          {
+            "label": "臺北市政府｜多元師資政策",
+            "url": "https://www.ipc.gov.taipei/News_Content.aspx?n=B60EBD177BCC3A23&s=AF8C0F8D14215E69&sms=9D0420B56DA2554E"
           }
         ]
       }
@@ -5037,7 +5684,7 @@ const people = [
     "region": "桃園市",
     "party": "民主進步黨",
     "term": "2014-12-25 至 2018-12-24",
-    "note": "任期查核進行中，分數依已查核的承諾計算。",
+    "note": "本頁分數依已收錄並判定的承諾計算，競選來源仍須確認涵蓋範圍。",
     "official": null,
     "bulletin": {
       "label": "2014 年桃園市市長選舉公報",
@@ -5051,24 +5698,7 @@ const people = [
       "title": "2014 競選政見｜鄭文燦",
       "summary": "已確認 12 項承諾的競選來源，實績依下方查核進度顯示。",
       "sources": [],
-      "additionalPledges": [
-        {
-          "section": "第 4 項",
-          "title": "增設 50 所公辦托嬰中心",
-          "promiseSource": {
-            "label": "2014 年桃園市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "第 10 項",
-          "title": "興建航空博物館",
-          "promiseSource": {
-            "label": "2014 年桃園市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        }
-      ]
+      "additionalPledges": []
     },
     "items": [
       {
@@ -5370,6 +6000,68 @@ const people = [
             "url": "https://eyeseenews.com/important-news/965-9-1-%E6%A1%83%E5%9C%92%E7%87%9F%E9%A4%8A%E5%8D%88%E9%A4%90-%E3%80%8C%E5%A4%A9%E5%A4%A9%E5%AE%89%E5%BF%83%E9%A3%9F%E6%9D%90%E3%80%8D-%E6%8E%A8%E5%85%8D%E8%B2%BB%E7%87%9F%E9%A4%8A%E6%97%A9%E9%A4%90"
           }
         ]
+      },
+      {
+        "title": "增設 50 所公辦托嬰中心",
+        "cat": "托育",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「第 4 項」提出增設 50 所公辦托嬰中心。",
+        "result": "桃園縣在 2014 年已設第一家公設民營托嬰中心，升格後繼續規劃和設置。市府資料顯示 2022 年底全市公設民營中心共 20 家。",
+        "con": [
+          "是否已在首任增設 50 家？【複查：未能成立。官方較晚的全市數也低於 50，報告更將 20 家托育家園和 20 家公托分列。缺 2018 年底逐家清冊。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "桃園縣公報｜選前第一家",
+            "url": "https://gazette.tycg.gov.tw/TYBulletin/Doc/10304.pdf?v=103211"
+          },
+          {
+            "label": "桃園市政府｜逐區公共托育計畫",
+            "url": "https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=633270"
+          },
+          {
+            "label": "桃園市政府｜2022 公托與家園分列",
+            "url": "https://ws.tycg.gov.tw/001/Upload/152/relfile/15006/1239571/2.pdf"
+          }
+        ]
+      },
+      {
+        "title": "興建航空博物館",
+        "cat": "文化",
+        "s": "na",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「第 10 項」提出興建航空博物館。",
+        "result": "任內可查到桃園基地文化資產勘查與黑貓中隊保存構想。",
+        "con": [
+          "黑貓紀念公園是否就是選舉公報所指的航空博物館？【複查：仍無法判斷。缺公報項目與該館的核定計畫、立案及實際開放文件。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "桃園市政府｜基地勘查與黑貓紀念公園",
+            "url": "https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=633227"
+          },
+          {
+            "label": "桃園市政府｜參考飛行博物館的規劃",
+            "url": "https://gab.tycg.gov.tw/News_Content.aspx?n=11895&s=1026396"
+          }
+        ]
       }
     ]
   },
@@ -5381,7 +6073,7 @@ const people = [
     "region": "臺中市",
     "party": "民主進步黨",
     "term": "2014-12-25 至 2018-12-24",
-    "note": "任期查核進行中，分數依已查核的承諾計算。",
+    "note": "本頁分數依已收錄並判定的承諾計算，競選來源仍須確認涵蓋範圍。",
     "official": null,
     "bulletin": {
       "label": "2014 年臺中市市長選舉公報",
@@ -5395,48 +6087,7 @@ const people = [
       "title": "2014 競選政見｜林佳龍",
       "summary": "已確認 12 項承諾的競選來源，實績依下方查核進度顯示。",
       "sources": [],
-      "additionalPledges": [
-        {
-          "section": "第 3 項",
-          "title": "強化區公所並建立單一服務窗口",
-          "promiseSource": {
-            "label": "2014 年臺中市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "第 5 項",
-          "title": "推動捷運綠線延伸大屯區",
-          "promiseSource": {
-            "label": "2014 年臺中市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "第 5 項",
-          "title": "擴充偏遠地區公車路線及補助",
-          "promiseSource": {
-            "label": "2014 年臺中市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "第 7 項",
-          "title": "增設公辦民營幼兒園",
-          "promiseSource": {
-            "label": "2014 年臺中市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "第 11 項",
-          "title": "設置大臺中農業發展基金",
-          "promiseSource": {
-            "label": "2014 年臺中市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        }
-      ]
+      "additionalPledges": []
     },
     "items": [
       {
@@ -5663,6 +6314,163 @@ const people = [
             "url": "https://news.pts.org.tw/article/290554"
           }
         ]
+      },
+      {
+        "title": "強化區公所並建立單一服務窗口",
+        "cat": "行政",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「第 3 項」提出強化區公所並建立單一服務窗口。",
+        "result": "臺中民政推出跨區收件，涵蓋敬老愛心卡、急難救助、兵籍等項目。",
+        "con": [
+          "是否等同所有區公所及所有業務均已整合為單一窗口？【複查：不能。報導只公布特定業務，議會另就原住民窗口追問。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "亞太新聞網｜跨區服務 45 項",
+            "url": "https://atanews.net/?taiwan-taichung=8973"
+          },
+          {
+            "label": "臺中市議會｜區公所窗口追蹤",
+            "url": "https://www.tccc.gov.tw/pic/DocCouncil/15828185171747%282%29.pdf"
+          }
+        ]
+      },
+      {
+        "title": "推動捷運綠線延伸大屯區",
+        "cat": "交通",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「第 5 項」提出推動捷運綠線延伸大屯區。",
+        "result": "林佳龍任內推進捷運綠線延伸，部分路線納入前瞻計畫。交通部後續核定可行性的綠線延伸涵蓋大坑及彰化段。",
+        "con": [
+          "可否以核定大坑或彰化段認定全部大屯交通承諾落實？【複查：不能。須區分當年範圍與後續核定路線，且均非任內完整交付。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "中央社｜任內納入前瞻與延伸討論",
+            "url": "https://www.cna.com.tw/news/aloc/201703270280.aspx"
+          },
+          {
+            "label": "彰化縣政府｜後續路線及邊界",
+            "url": "https://www.chcg.gov.tw/DTO/traffic/07other/other01_con.aspx?cate_id=6532&data_id=24511&topsn=6527"
+          },
+          {
+            "label": "交通部｜核定可行性",
+            "url": "https://www.motc.gov.tw/ch/app/news_list/view?id=14&module=news&serno=f3ffa84d-b66c-429c-a59b-6011f548ec12"
+          }
+        ]
+      },
+      {
+        "title": "擴充偏遠地區公車路線及補助",
+        "cat": "交通",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「第 5 項」提出擴充偏遠地區公車路線及補助。",
+        "result": "臺中交通局任內重整和平區等地公車路線，並調整公車補貼規則。",
+        "con": [
+          "是否可將 2022 年才上路的梨山幸福巴士算入？【複查：不能。第一任有偏鄉路線調整及補助措施，幸福巴士是後來的服務。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺中市政府｜和平區路網調整",
+            "url": "https://www.taichung.gov.tw/media/370706/%E5%9F%8E%E5%B8%82%E8%A3%81%E7%B8%AB%E5%B8%AB-%E6%94%B9%E8%AE%8A%E8%87%BA%E4%B8%AD%E7%9A%8415%E5%80%8B%E9%97%9C%E9%8D%B5%E6%B1%BA%E7%AD%96.pdf"
+          },
+          {
+            "label": "臺中市政府｜補貼制度",
+            "url": "https://www.taichung.gov.tw/979910/post"
+          },
+          {
+            "label": "臺中市政府｜後續幸福巴士日期",
+            "url": "https://www.taichung.gov.tw/media/1307960/07%E4%BA%A4%E9%80%9A%E5%B1%80.pdf"
+          }
+        ]
+      },
+      {
+        "title": "增設公辦民營幼兒園",
+        "cat": "教育",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「第 7 項」提出增設公辦民營幼兒園。",
+        "result": "臺中市任內委託公益團體設立非營利幼兒園，市府記錄五權國中附設園為第二家非營利園。",
+        "con": [
+          "2019 年大里幼兒園能否當作林佳龍任內成果？【複查：不能。2019 年案例由後任開幕；本項只採任內已開辦的案例。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺中市政府｜第二家園所開幕",
+            "url": "https://www.taichung.gov.tw/982427/post"
+          },
+          {
+            "label": "臺中市政府｜林佳龍任內設置模式",
+            "url": "https://www.taichung.gov.tw/8868/8872/9962/1041321"
+          },
+          {
+            "label": "中央社｜後任案例日期",
+            "url": "https://www.cna.com.tw/news/aloc/201907310201.aspx"
+          }
+        ]
+      },
+      {
+        "title": "設置大臺中農業發展基金",
+        "cat": "農業",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「第 11 項」提出設置大臺中農業發展基金。",
+        "result": "臺中市公布農業發展基金收支保管及運用管理辦法，為由農業局主管的特種基金，並在預算與年度施政中列支。",
+        "con": [
+          "是否只有市長喊話而沒有制度？【複查：不成立。市府公報與施政資料均有正式法規；基金用途與額度仍以各年度議會預決算為準。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺中市政府公報｜基金法規",
+            "url": "https://www.secretariat.taichung.gov.tw/media/292980/58178264586.pdf"
+          },
+          {
+            "label": "臺中市政府｜基金施行紀錄",
+            "url": "https://www.rdec.taichung.gov.tw/media/158104/642810582345.pdf"
+          },
+          {
+            "label": "台灣新聞網｜議會預算爭議",
+            "url": "https://www.5ch.com.tw/news.php?act=view&id=59782"
+          }
+        ]
       }
     ]
   },
@@ -5674,7 +6482,7 @@ const people = [
     "region": "臺南市",
     "party": "民主進步黨",
     "term": "2014-12-25 至 2017-09-07",
-    "note": "任期查核進行中，分數依已查核的承諾計算。 2017/09/07 交接，由李孟諺代理市長。",
+    "note": "本頁分數依已收錄並判定的承諾計算，競選來源仍須確認涵蓋範圍。 2017/09/07 交接，由李孟諺代理市長。",
     "official": null,
     "bulletin": {
       "label": "2014 年臺南市市長選舉公報",
@@ -5693,24 +6501,7 @@ const people = [
           "url": "https://www.cna.com.tw/news/aipl/201709070318.aspx"
         }
       ],
-      "additionalPledges": [
-        {
-          "section": "第 2 項",
-          "title": "倍增太陽能發電",
-          "promiseSource": {
-            "label": "2014 年臺南市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "第 9 項",
-          "title": "提供家境困難的國中小學生免費營養午餐",
-          "promiseSource": {
-            "label": "2014 年臺南市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        }
-      ]
+      "additionalPledges": []
     },
     "items": [
       {
@@ -6013,6 +6804,66 @@ const people = [
             "url": "https://www.president.gov.tw/Page/5"
           }
         ]
+      },
+      {
+        "title": "倍增太陽能發電",
+        "cat": "能源",
+        "s": "na",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「第 2 項」提出倍增太陽能發電。",
+        "result": "2017 年任內施政報告稱陽光電城取得 3,932 件同意備案，並公布總裝置容量與推估發電量。",
+        "con": [
+          "能否用備案件數或裝置容量驗證實際發電量翻倍？【複查：不能。缺承諾指定或合理可確定的基準年，以及同一電力統計口徑的實際年度發電量。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺南市議會｜2017 同意備案及發電估算",
+            "url": "https://w3fs.tainan.gov.tw/Download.ashx?n=5biC6K2w5pyD56ysMuWxhuesrDbmrKHluILplbfmlr3mlL%2FnuL3loLHlkYoo5pu46Z2i5aCx5ZGKKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzk5ODgvNjM3MTYvZjczMzk3OTctZDAwZi00ZGM3LTliODItNzg1OGU1MzVlZDBkLnBkZg%3D%3D"
+          },
+          {
+            "label": "亞太新聞網｜較早年度統計說法",
+            "url": "https://atanews.net/?taiwan-tainan=5493"
+          }
+        ]
+      },
+      {
+        "title": "提供家境困難的國中小學生免費營養午餐",
+        "cat": "教育",
+        "s": "ok",
+        "ps": "自提",
+        "pre": true,
+        "promise": "2014 年競選政見「第 9 項」提出提供家境困難的國中小學生免費營養午餐。",
+        "result": "臺南 2015 學年度施政報告記錄弱勢學生午餐費等補助。市府同期另提供百人以下學校午餐免繳費。",
+        "con": [
+          "小校免繳費能否等同全市經濟弱勢資格？【複查：不能。報告及議會資料將弱勢與小校措施分列。貧困學生午餐補助在更早年度已有。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "臺南市議會｜弱勢學生補助",
+            "url": "https://w3fs.tainan.gov.tw/Download.ashx?n=5biC6K2w5pyD56ysMuWxhuesrDPmrKHluILplbfmlr3mlL%2FnuL3loLHlkYoo5pu46Z2i5aCx5ZGKKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzk5ODgvNjM3MjYvM2FiMTU3ZmMtZDZkZi00MmU0LThhZWYtMjlmODYxNGE4ZGE4LnBkZg%3D%3D"
+          },
+          {
+            "label": "臺南議會資料站｜兩項政策區分",
+            "url": "https://tncc.olc.tw/motions/view/1deb1175-5034-47cb-abb3-edc280131a5b/"
+          },
+          {
+            "label": "監察院公報｜較早年度中央弱勢午餐補助",
+            "url": "https://www.cy.gov.tw/AP_HOME/Op_Upload/eDoc/%E5%85%AC%E5%A0%B1/98/0980000302659%28%E5%85%A8%29.pdf"
+          }
+        ]
       }
     ]
   },
@@ -6024,7 +6875,7 @@ const people = [
     "region": "高雄市",
     "party": "民主進步黨",
     "term": "2014-12-25 至 2018-04-20",
-    "note": "任期查核進行中，分數依已查核的承諾計算。 2018/04/20 交接，許立明自 04/21 起代理。",
+    "note": "本頁分數依已收錄並判定的承諾計算，競選來源仍須確認涵蓋範圍。 2018/04/20 交接，許立明自 04/21 起代理。",
     "official": null,
     "bulletin": {
       "label": "2014 年高雄市市長選舉公報",
@@ -6047,72 +6898,7 @@ const people = [
           "url": "https://www.nsysu.edu.tw/p/404-1000-106336.php?Lang=zh-tw"
         }
       ],
-      "additionalPledges": [
-        {
-          "section": "防災與城市安全",
-          "title": "全面安檢具風險的產業設施，包含石化管線",
-          "promiseSource": {
-            "label": "2014 年高雄市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "防災與城市安全",
-          "title": "建立因應複合災害的預防與救援系統",
-          "promiseSource": {
-            "label": "2014 年高雄市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "產業轉型",
-          "title": "引進會展、郵輪、遊艇等產業",
-          "promiseSource": {
-            "label": "2014 年高雄市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "產業轉型",
-          "title": "推動企業營運總部南遷",
-          "promiseSource": {
-            "label": "2014 年高雄市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "交通",
-          "title": "整合公車、捷運、輕軌的智慧公共運輸",
-          "promiseSource": {
-            "label": "2014 年高雄市市長選舉公報",
-            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
-          }
-        },
-        {
-          "section": "競選施政白皮書",
-          "title": "推動亞洲新灣區二部曲",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://www.nsysu.edu.tw/p/404-1000-106336.php?Lang=zh-tw"
-          }
-        },
-        {
-          "section": "競選施政白皮書",
-          "title": "推動臺 28 線觀光遊廊",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://www.nsysu.edu.tw/p/404-1000-106336.php?Lang=zh-tw"
-          }
-        },
-        {
-          "section": "競選施政白皮書",
-          "title": "推動北高雄大岡山生活副都心",
-          "promiseSource": {
-            "label": "競選發表或當年報導",
-            "url": "https://www.nsysu.edu.tw/p/404-1000-106336.php?Lang=zh-tw"
-          }
-        }
-      ]
+      "additionalPledges": []
     },
     "items": [
       {
@@ -6177,6 +6963,253 @@ const people = [
           {
             "label": "競選發表或當年報導",
             "url": "https://www.nsysu.edu.tw/p/404-1000-106336.php?Lang=zh-tw"
+          }
+        ]
+      },
+      {
+        "title": "全面安檢具風險的產業設施，包含石化管線",
+        "cat": "安全",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「防災與城市安全」提出全面安檢具風險的產業設施，包含石化管線。",
+        "result": "高雄 2015 年公布既有工業管線管理自治條例，要求年度維運計畫及檢測報告。",
+        "con": [
+          "有規範是否等同所有具風險產業設施已全面實地檢測？【複查：不能。法規資料足以確認新設管線管理，但缺所有設施納管名冊及檢查結果。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "高雄市法規｜自治條例公布",
+            "url": "https://outlaw.kcg.gov.tw/LawContent.aspx?id=GL001021&kw=%E9%AB%98%E9%9B%84%E5%B8%82%E6%97%A2%E6%9C%89%E5%B7%A5%E6%A5%AD%E7%AE%A1%E7%B7%9A%E7%AE%A1%E7%90%86%E8%87%AA%E6%B2%BB%E6%A2%9D%E4%BE%8B"
+          },
+          {
+            "label": "高雄市議會｜管線維護及檢測要求",
+            "url": "https://cissearch.kcc.gov.tw/Upload/Attachment/ProjectReport/55/399db8ee-3341-4722-ba30-0a8b794771d3.pdf"
+          },
+          {
+            "label": "中央社｜管理條例審查爭議",
+            "url": "https://www.cna.com.tw/news/aipl/201510280212.aspx"
+          }
+        ]
+      },
+      {
+        "title": "建立因應複合災害的預防與救援系統",
+        "cat": "防災",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「防災與城市安全」提出建立因應複合災害的預防與救援系統。",
+        "result": "高雄 2017 年辦理地震、颱風引發工業管線事故的複合演練，並在災害應變中心演練指揮與救援。",
+        "con": [
+          "演練是否證明實際重大災害中會按同一標準運作？【複查：不能。演練及機關流程可核實，實際事件須獨立檢驗。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "國防部｜2017 複合演練紀錄",
+            "url": "https://www.mnd.gov.tw/Publication/74057"
+          },
+          {
+            "label": "高雄市府研究報告｜應變體系與缺口",
+            "url": "https://research.kcg.gov.tw/upload/RelFile/Research/1075/635852675621433694.pdf"
+          }
+        ]
+      },
+      {
+        "title": "引進會展、郵輪、遊艇等產業",
+        "cat": "產業",
+        "s": "part",
+        "ps": "自提",
+        "pre": true,
+        "promise": "2014 年競選政見「產業轉型」提出引進會展、郵輪、遊艇等產業。",
+        "result": "高雄在任內持續舉辦國際遊艇展、接待郵輪靠港並運用展覽館。大型郵輪旅運中心到後續任期才啟用。",
+        "con": [
+          "能否將選前的第一屆遊艇展或 2014 年展覽館開幕視為本任新增？【複查：不能。議會報告與市府沿革記錄第一場在 2014 年 5 月；本任有續辦展會，完整郵輪設施跨期。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "高雄市議會｜2014 年遊艇展基準",
+            "url": "https://cissearch.kcc.gov.tw/Upload/Attachment/%E5%85%AC%E5%A0%B1%E8%B3%87%E6%96%99/%E9%AB%98%E9%9B%84%E5%B8%82%E8%AD%B0%E6%9C%83/5%E5%8D%B7/12%E6%9C%9F/5%E5%8D%B712%E6%9C%9F10565%E8%B5%B7%E9%A0%8110595%E8%BF%84%E9%A0%81.pdf"
+          },
+          {
+            "label": "高雄市政府｜2016 年遊艇展",
+            "url": "https://kcginfo.kcg.gov.tw/pda/active_content.aspx?s=47DDD0E0A9658618"
+          },
+          {
+            "label": "高雄市政府｜港口與會展沿革",
+            "url": "https://takao.kcg.gov.tw/article/2074"
+          }
+        ]
+      },
+      {
+        "title": "推動企業營運總部南遷",
+        "cat": "產業",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「產業轉型」提出推動企業營運總部南遷。",
+        "result": "臺灣中油董事會於 2016 年通過總公司設籍高雄，市府亦要求工業管線業者強化在地管理。",
+        "con": [
+          "總公司設籍是否就是營運總部與人員實質南遷？【複查：不能等同。中油記載變更設籍，當日中央社報導董事會未討論實質搬遷。缺進駐或人員轉移紀錄。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "台灣中油｜公司沿革",
+            "url": "https://www.cpc.com.tw/cp.aspx?Create=1&n=3"
+          },
+          {
+            "label": "中央社｜登記與實際南遷差異",
+            "url": "https://www.cna.com.tw/news/afe/201606170375.aspx"
+          },
+          {
+            "label": "立法院公報｜地方與中央討論",
+            "url": "https://ppg.ly.gov.tw/ppg/PublicationBulletinDetail/download/communique1/final/pdf/105/44/LCIDC01_1054401_00002.pdf"
+          }
+        ]
+      },
+      {
+        "title": "整合公車、捷運、輕軌的智慧公共運輸",
+        "cat": "交通",
+        "s": "ok",
+        "ps": "自提",
+        "pre": true,
+        "promise": "2014 年競選政見「交通」提出整合公車、捷運、輕軌的智慧公共運輸。",
+        "result": "高雄在既有公車與捷運票證轉乘中導入輕軌，輕軌亦可持一卡通等多卡通票證及適用轉乘優惠。",
+        "con": [
+          "既有捷運公車優惠是否為本任才提供？【複查：不成立。交通局記載 2011 年已實施。輕軌加入為後續整合成果。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "2014 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ],
+        "src": [
+          {
+            "label": "高雄市議會｜輕軌票證及轉乘",
+            "url": "https://cissearch.kcc.gov.tw/Upload/Attachment/%E5%85%AC%E5%A0%B1%E8%B3%87%E6%96%99/%E9%AB%98%E9%9B%84%E5%B8%82%E8%AD%B0%E6%9C%83/10%E5%8D%B7/7%E6%9C%9F/10%E5%8D%B77%E6%9C%9F07298%E8%B5%B7%E9%A0%8107408%E8%BF%84%E9%A0%81.pdf"
+          },
+          {
+            "label": "高雄市交通局｜既有轉乘優惠",
+            "url": "https://cissearch.kcc.gov.tw/system/bulletin/Pdfview.aspx?file=~%2FUpload%2FAttachment%2F%E5%85%AC%E5%A0%B1%E8%B3%87%E6%96%99%2F%E9%AB%98%E9%9B%84%E5%B8%82%E8%AD%B0%E6%9C%83%2F15%E5%8D%B7%2F1%E6%9C%9F%2F15%E5%8D%B71%E6%9C%9F03497%E8%B5%B7%E9%A0%8103553%E8%BF%84%E9%A0%81.pdf&page=1"
+          }
+        ]
+      },
+      {
+        "title": "推動亞洲新灣區二部曲",
+        "cat": "城市建設",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「競選施政白皮書」提出推動亞洲新灣區二部曲。",
+        "result": "2017 年成立亞洲新灣區聯盟，2018 年 1 月與台電啟動特貿三招商。",
+        "con": [
+          "聯盟成立及招商是否等同整區已完工？【複查：不成立。議會文件將招商與後續開發分開，且本項評二期土地招商，不重複使用早期公共工程完工。】",
+          "部分成果尚未用第二個獨立來源交叉查證。"
+        ],
+        "promiseSrc": [
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://www.nsysu.edu.tw/p/404-1000-106336.php?Lang=zh-tw"
+          }
+        ],
+        "src": [
+          {
+            "label": "高雄市議會｜亞灣聯盟與招商日期",
+            "url": "https://cissearch.kcc.gov.tw/Upload/Attachment/BusinessReport/1091/bfe977a1-c08e-49b4-9dda-cbb3db98d41d.pdf"
+          },
+          {
+            "label": "高雄市都發局｜開發分工與用地",
+            "url": "https://urban-web.kcg.gov.tw/KDA/web_upload/KDA05/KDA0501/%E8%A8%88%E7%95%AB%E6%9B%B820240110155440-7.pdf"
+          },
+          {
+            "label": "中央社｜第二期政策範圍",
+            "url": "https://www.cna.com.tw/news/afe/201510110054.aspx"
+          }
+        ]
+      },
+      {
+        "title": "推動臺 28 線觀光遊廊",
+        "cat": "觀光",
+        "s": "na",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「競選施政白皮書」提出推動臺 28 線觀光遊廊。",
+        "result": "2016 年有與臺 28 線相接的道路及自行車路網規劃，也有旗美觀光交通措施。",
+        "con": [
+          "能否確認整個具名的臺 28 線觀光遊廊完成？【複查：仍無法判斷。現有資料分別屬路網或觀光交通，缺任內遊廊計畫的正式範圍、預算與工程驗收。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://www.nsysu.edu.tw/p/404-1000-106336.php?Lang=zh-tw"
+          }
+        ],
+        "src": [
+          {
+            "label": "交通部運研所｜臺 28 線路網",
+            "url": "https://www.iot.gov.tw/uploads/asset/data/66196bce367376304acd4d8a/%E8%87%AA%E8%A1%8C%E8%BB%8A%E5%8F%8B%E5%96%84%E7%92%B0%E5%A2%83%E8%B7%AF%E7%B6%B2%E6%95%B4%E9%AB%94%E8%A6%8F%E5%8A%83%E8%88%87%E8%A9%95%E4%BC%B0%283-3%29%20.pdf"
+          },
+          {
+            "label": "媒體報導｜連絡道路評估",
+            "url": "https://n.yam.com/Article/20161226031161"
+          },
+          {
+            "label": "台灣新聞網｜旗美觀光公車",
+            "url": "https://www.5ch.com.tw/news.php?act=view&id=34003"
+          }
+        ]
+      },
+      {
+        "title": "推動北高雄大岡山生活副都心",
+        "cat": "都市計畫",
+        "s": "part",
+        "ps": "自提",
+        "pre": false,
+        "promise": "2014 年競選政見「競選施政白皮書」提出推動北高雄大岡山生活副都心。",
+        "result": "高雄任內推動岡山第 87 期市地重劃，2017 年大鵬九村工程動土並規劃公共設施空間。",
+        "con": [
+          "單件重劃能否代表整體大岡山生活副都心均落實？【複查：不能。可確認任內有地區開發工程，完整副都心範圍及就業、交通與生活服務成果尚缺。】"
+        ],
+        "promiseSrc": [
+          {
+            "label": "競選發表或當年報導",
+            "url": "https://www.nsysu.edu.tw/p/404-1000-106336.php?Lang=zh-tw"
+          }
+        ],
+        "src": [
+          {
+            "label": "中央社｜第 87 期重劃動土",
+            "url": "https://www.cna.com.tw/news/aloc/201707270163.aspx"
+          },
+          {
+            "label": "亞太新聞網｜規劃及公共設施",
+            "url": "https://www.atanews.net/?society-transport=34352"
           }
         ]
       }
