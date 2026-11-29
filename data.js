@@ -2036,3 +2036,1422 @@ people.find(person => person.id === "tainan").items.push({
     }
   ]
 });
+
+people.push(...[
+  {
+    "id": "taipei-2018",
+    "e": "2018",
+    "name": "柯文哲",
+    "office": "市長",
+    "region": "臺北市",
+    "party": "無黨籍",
+    "term": "2018-12-25 至 2022-12-24",
+    "note": "已建立競選政見資料，任內查核待完成。",
+    "official": null,
+    "bulletin": {
+      "label": "2018 年臺北市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    "discovery": {
+      "label": "中選會｜當選人公告",
+      "url": "https://web.cec.gov.tw/hcec/article/27165"
+    },
+    "campaign": {
+      "title": "2018 競選政見｜柯文哲",
+      "summary": "已確認 12 項承諾的競選來源，實績依下方查核進度顯示。",
+      "sources": [
+        {
+          "label": "柯文哲競選影音｜我們的臺北藍圖",
+          "url": "https://www.youtube.com/watch?v=6UklmNcUET0"
+        }
+      ],
+      "additionalPledges": [
+        {
+          "section": "銀髮照顧",
+          "title": "建立長者共餐據點",
+          "promiseSource": {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "銀髮照顧",
+          "title": "免費提供長者肺炎鏈球菌疫苗",
+          "promiseSource": {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "銀髮照顧",
+          "title": "增設日照中心",
+          "promiseSource": {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "友善幼托",
+          "title": "擴展平價的社區型托育",
+          "promiseSource": {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "綠能交通",
+          "title": "推動 1,280 元定期票",
+          "promiseSource": {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "綠能交通",
+          "title": "推動幹線公車",
+          "promiseSource": {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "興建公宅",
+          "title": "推進公報所列約 1.2 萬戶公宅的施工與發包",
+          "promiseSource": {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "都市發展",
+          "title": "推動斯文里公辦都更",
+          "promiseSource": {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "都市發展",
+          "title": "改建老舊市場",
+          "promiseSource": {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "適性教育",
+          "title": "推廣雙語教育",
+          "promiseSource": {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "政治文化",
+          "title": "實行參與式預算",
+          "promiseSource": {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "政治文化",
+          "title": "實行 i-Voting",
+          "promiseSource": {
+            "label": "2018 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        }
+      ]
+    },
+    "items": []
+  },
+  {
+    "id": "newtaipei-2018",
+    "e": "2018",
+    "name": "侯友宜",
+    "office": "市長",
+    "region": "新北市",
+    "party": "中國國民黨",
+    "term": "2018-12-25 至 2022-12-24",
+    "note": "已建立競選政見資料，任內查核待完成。",
+    "official": null,
+    "bulletin": {
+      "label": "2018 年新北市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    "discovery": {
+      "label": "中選會｜當選人公告",
+      "url": "https://web.cec.gov.tw/hcec/article/27165"
+    },
+    "campaign": {
+      "title": "2018 競選政見｜侯友宜",
+      "summary": "已確認 9 項承諾的競選來源，實績依下方查核進度顯示。 回查選前發表及報導後，仍待取得完整競選官網或白皮書。",
+      "sources": [],
+      "additionalPledges": [
+        {
+          "section": "市長候選人政見欄",
+          "title": "續推新北軌道建設",
+          "promiseSource": {
+            "label": "2018 年新北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "市長候選人政見欄",
+          "title": "透過大規模都市更新改善老屋居住安全",
+          "promiseSource": {
+            "label": "2018 年新北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "候選人競選影片",
+          "title": "公共托育量能加倍",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/aloc/201810190275.aspx"
+          }
+        },
+        {
+          "section": "選前公開宣示",
+          "title": "增加社會住宅",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/aloc/201810280164.aspx"
+          }
+        },
+        {
+          "section": "選前公開宣示",
+          "title": "增加公共托老設施",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/aloc/201810280164.aspx"
+          }
+        },
+        {
+          "section": "2018/08/17 都更三箭發表",
+          "title": "以捷運站周邊為都市更新重點",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/aloc/201808170131.aspx"
+          }
+        },
+        {
+          "section": "2018/08/17 都更三箭發表",
+          "title": "推動各行政區主要幹道沿線都更",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/aloc/201808170131.aspx"
+          }
+        },
+        {
+          "section": "2018/10/03 青春山海線發表",
+          "title": "串聯淡水至三貂角的北海岸綠能旅遊",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/aloc/201810030235.aspx"
+          }
+        },
+        {
+          "section": "2018/10/03 青春山海線發表",
+          "title": "逐步在景點公有停車場設置充電站",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/aloc/201810030235.aspx"
+          }
+        }
+      ]
+    },
+    "items": []
+  },
+  {
+    "id": "taoyuan-2018",
+    "e": "2018",
+    "name": "鄭文燦",
+    "office": "市長",
+    "region": "桃園市",
+    "party": "民主進步黨",
+    "term": "2018-12-25 至 2022-12-24",
+    "note": "已建立競選政見資料，任內查核待完成。",
+    "official": null,
+    "bulletin": {
+      "label": "2018 年桃園市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    "discovery": {
+      "label": "中選會｜當選人公告",
+      "url": "https://web.cec.gov.tw/hcec/article/27165"
+    },
+    "campaign": {
+      "title": "2018 競選政見｜鄭文燦",
+      "summary": "已確認 12 項承諾的競選來源，實績依下方查核進度顯示。",
+      "sources": [],
+      "additionalPledges": [
+        {
+          "section": "第 2 項",
+          "title": "推動捷運綠線動工",
+          "promiseSource": {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 2 項",
+          "title": "推動龜山棕線定案",
+          "promiseSource": {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 2 項",
+          "title": "推動三鶯線八德段定案",
+          "promiseSource": {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 3 項",
+          "title": "增設龍潭高原交流道",
+          "promiseSource": {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 3 項",
+          "title": "增設桃園中正北交流道",
+          "promiseSource": {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 4 項",
+          "title": "興辦公有民營市立醫院",
+          "promiseSource": {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 4 項",
+          "title": "增設各生活圈的親子館",
+          "promiseSource": {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 6 項",
+          "title": "增加共融式遊戲設施",
+          "promiseSource": {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 8 項",
+          "title": "完成桃園市立圖書館總館",
+          "promiseSource": {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 8 項",
+          "title": "完成桃園會展中心",
+          "promiseSource": {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 8 項",
+          "title": "興建乙未戰爭紀念公園",
+          "promiseSource": {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 12 項",
+          "title": "完成原住民實驗高中",
+          "promiseSource": {
+            "label": "2018 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        }
+      ]
+    },
+    "items": []
+  },
+  {
+    "id": "taichung-2018",
+    "e": "2018",
+    "name": "盧秀燕",
+    "office": "市長",
+    "region": "臺中市",
+    "party": "中國國民黨",
+    "term": "2018-12-25 至 2022-12-24",
+    "note": "目前分數依已查核的承諾計算。",
+    "official": null,
+    "bulletin": {
+      "label": "2018 年臺中市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    "discovery": {
+      "label": "中選會｜當選人公告",
+      "url": "https://web.cec.gov.tw/hcec/article/27165"
+    },
+    "campaign": {
+      "title": "2018 競選政見｜盧秀燕",
+      "summary": "已確認 11 項承諾的競選來源，實績依下方查核進度顯示。",
+      "sources": [],
+      "additionalPledges": [
+        {
+          "section": "陽光政治",
+          "title": "公開可依法提供的市政資訊及合作備忘錄",
+          "promiseSource": {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "空氣環保",
+          "title": "推動公車 2.0",
+          "promiseSource": {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "活水經濟",
+          "title": "制定財稅優惠自治條例",
+          "promiseSource": {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "活水經濟",
+          "title": "啟動青創 2.0 並提供一站式服務",
+          "promiseSource": {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "活水經濟",
+          "title": "興建國際會展中心",
+          "promiseSource": {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "轉運任意門",
+          "title": "完成臺 74 線接國道 1 號",
+          "promiseSource": {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "幸福宜居城",
+          "title": "新設兒童安全及教育委員會",
+          "promiseSource": {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "幸福宜居城",
+          "title": "增設公共托育及公立幼兒園",
+          "promiseSource": {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "幸福宜居城",
+          "title": "恢復老人健保補助",
+          "promiseSource": {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "幸福宜居城",
+          "title": "增設國民運動中心",
+          "promiseSource": {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        }
+      ]
+    },
+    "items": [
+      {
+        "title": "完成捷運綠線通車營運",
+        "cat": "交通",
+        "result": "臺中捷運綠線於 2021/04/25 正式通車。",
+        "con": [
+          "試營運曾因故障停駛，能否證明正式通車？【複查：能，市府和中央社均記錄 2021/04/25 正式營運。】",
+          "是否為本任才開始興建？【複查：否，市府記載工程跨任期；本承諾評估的是正式通車。】"
+        ],
+        "src": [
+          {
+            "label": "臺中市政府｜正式通車",
+            "url": "https://www.taichung.gov.tw/1773260/post"
+          },
+          {
+            "label": "中央社｜正式營運紀錄",
+            "url": "https://www.cna.com.tw/news/ahel/202104250101.aspx"
+          }
+        ],
+        "promise": "2018 年市長選舉公報提出完成捷運綠線通車營運。",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promiseSrc": [
+          {
+            "label": "2018 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tainan-2018",
+    "e": "2018",
+    "name": "黃偉哲",
+    "office": "市長",
+    "region": "臺南市",
+    "party": "民主進步黨",
+    "term": "2018-12-25 至 2022-12-24",
+    "note": "已建立競選政見資料，任內查核待完成。",
+    "official": null,
+    "bulletin": {
+      "label": "2018 年臺南市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    "discovery": {
+      "label": "中選會｜當選人公告",
+      "url": "https://web.cec.gov.tw/hcec/article/27165"
+    },
+    "campaign": {
+      "title": "2018 競選政見｜黃偉哲",
+      "summary": "已確認 12 項承諾的競選來源，實績依下方查核進度顯示。",
+      "sources": [],
+      "additionalPledges": [
+        {
+          "section": "市政革新",
+          "title": "公開標案與審查委員",
+          "promiseSource": {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "市政革新",
+          "title": "成立智慧城市辦公室並設資訊長",
+          "promiseSource": {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "市政革新",
+          "title": "定期直播市政報告及回應市民提問",
+          "promiseSource": {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "文化觀旅",
+          "title": "推進國家圖書館南部分館",
+          "promiseSource": {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "文化觀旅",
+          "title": "推動岸內糖廠影視基地",
+          "promiseSource": {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "產業經濟",
+          "title": "建置陸海空 AI 無人載具示範場域",
+          "promiseSource": {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "產業經濟",
+          "title": "推進農漁冷鏈物流雙核心",
+          "promiseSource": {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "基礎設施",
+          "title": "設置生態滯洪公園",
+          "promiseSource": {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "基礎設施",
+          "title": "任內推動先進軌道運輸系統動工",
+          "promiseSource": {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "希望家園",
+          "title": "成立青年事務專責機構",
+          "promiseSource": {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "希望家園",
+          "title": "興建青年公宅",
+          "promiseSource": {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "希望家園",
+          "title": "增設弱勢優先的公立幼兒園",
+          "promiseSource": {
+            "label": "2018 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        }
+      ]
+    },
+    "items": []
+  },
+  {
+    "id": "kaohsiung-2018",
+    "e": "2018",
+    "name": "韓國瑜",
+    "office": "市長",
+    "region": "高雄市",
+    "party": "中國國民黨",
+    "term": "2018-12-25 至 2020-06-12",
+    "note": "目前分數依已查核的承諾計算。 2020/06/12 中選會公告罷免通過，韓國瑜解職。後續代理及補選另屬不同任期。",
+    "official": null,
+    "bulletin": {
+      "label": "2018 年高雄市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    "discovery": {
+      "label": "中選會｜當選人公告",
+      "url": "https://web.cec.gov.tw/hcec/article/27165"
+    },
+    "campaign": {
+      "title": "2018 競選政見｜韓國瑜",
+      "summary": "已確認 10 項承諾的競選來源，實績依下方查核進度顯示。",
+      "sources": [
+        {
+          "label": "罷免結果公告紀錄｜中央社",
+          "url": "https://www.cna.com.tw/news/firstnews/202006125006.aspx"
+        }
+      ],
+      "additionalPledges": [
+        {
+          "section": "第 1 項",
+          "title": "推動中英文雙語教育",
+          "promiseSource": {
+            "label": "2018 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 2 項",
+          "title": "由市長領導招商引資小組",
+          "promiseSource": {
+            "label": "2018 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 3 項",
+          "title": "推動農漁畜產品南南合作及外銷",
+          "promiseSource": {
+            "label": "2018 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 4 項",
+          "title": "發展醫療美容旅遊",
+          "promiseSource": {
+            "label": "2018 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 5 項",
+          "title": "升級高雄軟體園區",
+          "promiseSource": {
+            "label": "2018 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 6 項",
+          "title": "推動路平專案",
+          "promiseSource": {
+            "label": "2018 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 7 項",
+          "title": "結合校區、社區及警區防治校園毒品",
+          "promiseSource": {
+            "label": "2018 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 8 項",
+          "title": "籌設青年創業基金",
+          "promiseSource": {
+            "label": "2018 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 10 項",
+          "title": "監督燃煤品質以改善空污",
+          "promiseSource": {
+            "label": "2018 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        }
+      ]
+    },
+    "items": [
+      {
+        "title": "成立青年局",
+        "cat": "青年",
+        "result": "高雄市政府青年局於 2019/10/01 成立。",
+        "con": [
+          "是否已有正式機關？【複查：成立，青年局官方沿革記載 2019 年 10 月成立，公視報導同月 1 日揭牌。】",
+          "創業基金未完全到位是否影響本項？【複查：基金規模應另查；機關成立有獨立證據。】"
+        ],
+        "src": [
+          {
+            "label": "高雄市政府青年局｜機關沿革",
+            "url": "https://youth.kcg.gov.tw/cp.aspx?n=2"
+          },
+          {
+            "label": "公視｜青年局揭牌及基金質疑",
+            "url": "https://news.pts.org.tw/article/448557"
+          }
+        ],
+        "promise": "2018 年市長選舉公報提出成立青年局。",
+        "s": "ok",
+        "ps": "自提",
+        "pre": false,
+        "promiseSrc": [
+          {
+            "label": "2018 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/107%E5%B9%B4/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "taipei-2014",
+    "e": "2014",
+    "name": "柯文哲",
+    "office": "市長",
+    "region": "臺北市",
+    "party": "無黨籍",
+    "term": "2014-12-25 至 2018-12-24",
+    "note": "已建立競選政見資料，任內查核待完成。",
+    "official": null,
+    "bulletin": {
+      "label": "2014 年臺北市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/01%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    "discovery": {
+      "label": "中選會｜當選人公告",
+      "url": "https://web.cec.gov.tw/central/article/7537"
+    },
+    "campaign": {
+      "title": "2014 競選政見｜柯文哲",
+      "summary": "已確認 10 項承諾的競選來源，實績依下方查核進度顯示。",
+      "sources": [],
+      "additionalPledges": [
+        {
+          "section": "公民憲章",
+          "title": "建立市民提案及參與市政的平台",
+          "promiseSource": {
+            "label": "2014 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/01%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "公民憲章",
+          "title": "公開市政府資訊與預算執行",
+          "promiseSource": {
+            "label": "2014 年臺北市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/01%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "公辦政見發表會",
+          "title": "實施參與式預算",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.taiwanenews.com/doc/weekly150.pdf"
+          }
+        },
+        {
+          "section": "公辦政見發表會",
+          "title": "以網路投票讓市民參與局處首長遴選",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.taiwanenews.com/doc/weekly150.pdf"
+          }
+        },
+        {
+          "section": "選前住宅政見發表",
+          "title": "推動公有出租住宅，目標約 5 萬戶",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=359578"
+          }
+        },
+        {
+          "section": "競選教育與托育政見",
+          "title": "高中與鄰近大學建立策略聯盟",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11574"
+          }
+        },
+        {
+          "section": "競選教育與托育政見",
+          "title": "建立高職與企業合作的實習平台",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11574"
+          }
+        },
+        {
+          "section": "競選教育與托育政見",
+          "title": "調整社區高中職校長評鑑",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11574"
+          }
+        },
+        {
+          "section": "競選教育與托育政見",
+          "title": "建立課後照顧人員培訓班",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11574"
+          }
+        },
+        {
+          "section": "競選教育與托育政見",
+          "title": "設立公共保母訓練及媒合制度",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11574"
+          }
+        }
+      ]
+    },
+    "items": []
+  },
+  {
+    "id": "newtaipei-2014",
+    "e": "2014",
+    "name": "朱立倫",
+    "office": "市長",
+    "region": "新北市",
+    "party": "中國國民黨",
+    "term": "2014-12-25 至 2018-12-24",
+    "note": "已建立競選政見資料，任內查核待完成。",
+    "official": null,
+    "bulletin": {
+      "label": "2014 年新北市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/02%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    "discovery": {
+      "label": "中選會｜當選人公告",
+      "url": "https://web.cec.gov.tw/central/article/7537"
+    },
+    "campaign": {
+      "title": "2014 競選政見｜朱立倫",
+      "summary": "已確認 6 項承諾的競選來源，實績依下方查核進度顯示。 回查選前發表及報導後，仍待取得完整競選官網或白皮書。",
+      "sources": [],
+      "additionalPledges": [
+        {
+          "section": "連任社福政見",
+          "title": "公共托育中心每年啟用 10 家",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11784"
+          }
+        },
+        {
+          "section": "連任社福政見",
+          "title": "設籍父母每胎補助 2 萬元",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11784"
+          }
+        },
+        {
+          "section": "連任社福政見",
+          "title": "推動超商幸福保衛站及社工協助",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11784"
+          }
+        },
+        {
+          "section": "連任社福政見",
+          "title": "推動公立國中小營養午餐供應有機蔬菜",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11784"
+          }
+        },
+        {
+          "section": "連任社福政見",
+          "title": "推動社區老人共餐",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://npost.tw/archives/11784"
+          }
+        },
+        {
+          "section": "選前交通主張",
+          "title": "安坑輕軌以 7 年內完成為目標",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.cna.com.tw/news/ahel/201411110180.aspx"
+          }
+        }
+      ]
+    },
+    "items": []
+  },
+  {
+    "id": "taoyuan-2014",
+    "e": "2014",
+    "name": "鄭文燦",
+    "office": "市長",
+    "region": "桃園市",
+    "party": "民主進步黨",
+    "term": "2014-12-25 至 2018-12-24",
+    "note": "已建立競選政見資料，任內查核待完成。",
+    "official": null,
+    "bulletin": {
+      "label": "2014 年桃園市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    "discovery": {
+      "label": "中選會｜當選人公告",
+      "url": "https://web.cec.gov.tw/central/article/7537"
+    },
+    "campaign": {
+      "title": "2014 競選政見｜鄭文燦",
+      "summary": "已確認 12 項承諾的競選來源，實績依下方查核進度顯示。",
+      "sources": [],
+      "additionalPledges": [
+        {
+          "section": "第 1 項",
+          "title": "航空城開發引入公民聽證",
+          "promiseSource": {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 2 項",
+          "title": "推動桃園捷運綠線延伸大溪",
+          "promiseSource": {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 3 項",
+          "title": "全區公車前 8 公里免費",
+          "promiseSource": {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 4 項",
+          "title": "增設 50 所公辦托嬰中心",
+          "promiseSource": {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 4 項",
+          "title": "培育 5,000 位專業保母",
+          "promiseSource": {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 5 項",
+          "title": "四年興建 2 萬戶只租不售社宅",
+          "promiseSource": {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 5 項",
+          "title": "在地就業青年每月租金補貼 5,000 元，每年 1 萬戶",
+          "promiseSource": {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 6 項",
+          "title": "3 歲以下兒童每月育兒津貼 3,000 元",
+          "promiseSource": {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 6 項",
+          "title": "每胎生育補助 3 萬元",
+          "promiseSource": {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 6 項",
+          "title": "推出國小免費營養早餐",
+          "promiseSource": {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 7 項",
+          "title": "成立青年事務局",
+          "promiseSource": {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 10 項",
+          "title": "興建航空博物館",
+          "promiseSource": {
+            "label": "2014 年桃園市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        }
+      ]
+    },
+    "items": []
+  },
+  {
+    "id": "taichung-2014",
+    "e": "2014",
+    "name": "林佳龍",
+    "office": "市長",
+    "region": "臺中市",
+    "party": "民主進步黨",
+    "term": "2014-12-25 至 2018-12-24",
+    "note": "已建立競選政見資料，任內查核待完成。",
+    "official": null,
+    "bulletin": {
+      "label": "2014 年臺中市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    "discovery": {
+      "label": "中選會｜當選人公告",
+      "url": "https://web.cec.gov.tw/central/article/7537"
+    },
+    "campaign": {
+      "title": "2014 競選政見｜林佳龍",
+      "summary": "已確認 12 項承諾的競選來源，實績依下方查核進度顯示。",
+      "sources": [],
+      "additionalPledges": [
+        {
+          "section": "第 2 項",
+          "title": "推動臺鐵山海線環狀化及捷運化",
+          "promiseSource": {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 3 項",
+          "title": "強化區公所並建立單一服務窗口",
+          "promiseSource": {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 5 項",
+          "title": "爭取恢復捷運藍線",
+          "promiseSource": {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 5 項",
+          "title": "推動捷運綠線延伸大屯區",
+          "promiseSource": {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 5 項",
+          "title": "擴充偏遠地區公車路線及補助",
+          "promiseSource": {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 7 項",
+          "title": "托育補助延長至 3 歲",
+          "promiseSource": {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 7 項",
+          "title": "增設公辦民營幼兒園",
+          "promiseSource": {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 8 項",
+          "title": "補助 65 歲以上長者全口假牙",
+          "promiseSource": {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 9 項",
+          "title": "成立食物銀行",
+          "promiseSource": {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 10 項",
+          "title": "興建社會住宅",
+          "promiseSource": {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 11 項",
+          "title": "設置大臺中農業發展基金",
+          "promiseSource": {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 14 項",
+          "title": "推動臺中花博",
+          "promiseSource": {
+            "label": "2014 年臺中市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/04%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        }
+      ]
+    },
+    "items": []
+  },
+  {
+    "id": "tainan-2014",
+    "e": "2014",
+    "name": "賴清德",
+    "office": "市長",
+    "region": "臺南市",
+    "party": "民主進步黨",
+    "term": "2014-12-25 至 2017-09-07",
+    "note": "已建立競選政見資料，任內查核待完成。 2017/09/07 交接，由李孟諺代理市長。",
+    "official": null,
+    "bulletin": {
+      "label": "2014 年臺南市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    "discovery": {
+      "label": "中選會｜當選人公告",
+      "url": "https://web.cec.gov.tw/central/article/7537"
+    },
+    "campaign": {
+      "title": "2014 競選政見｜賴清德",
+      "summary": "已確認 12 項承諾的競選來源，實績依下方查核進度顯示。",
+      "sources": [
+        {
+          "label": "臺南市長交接紀錄｜中央社",
+          "url": "https://www.cna.com.tw/news/aipl/201709070318.aspx"
+        }
+      ],
+      "additionalPledges": [
+        {
+          "section": "第 1 項",
+          "title": "興建臺南市美術館",
+          "promiseSource": {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 1 項",
+          "title": "興建圖書總館",
+          "promiseSource": {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 1 項",
+          "title": "升級左鎮化石館",
+          "promiseSource": {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 1 項",
+          "title": "修復並活化臺南水道",
+          "promiseSource": {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 2 項",
+          "title": "倍增太陽能發電",
+          "promiseSource": {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 2 項",
+          "title": "建立公共自行車系統",
+          "promiseSource": {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 7 項",
+          "title": "推動市民卡",
+          "promiseSource": {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 7 項",
+          "title": "推動鐵路地下化",
+          "promiseSource": {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 9 項",
+          "title": "65 歲以上長者有免費全口假牙方案",
+          "promiseSource": {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 9 項",
+          "title": "提供家境困難的國中小學生免費營養午餐",
+          "promiseSource": {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 12 項",
+          "title": "推動英語成為第二官方語言，期限 10 年",
+          "promiseSource": {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "第 12 項",
+          "title": "興建亞太棒球訓練中心",
+          "promiseSource": {
+            "label": "2014 年臺南市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/05%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        }
+      ]
+    },
+    "items": []
+  },
+  {
+    "id": "kaohsiung-2014",
+    "e": "2014",
+    "name": "陳菊",
+    "office": "市長",
+    "region": "高雄市",
+    "party": "民主進步黨",
+    "term": "2014-12-25 至 2018-04-20",
+    "note": "已建立競選政見資料，任內查核待完成。 2018/04/20 交接，許立明自 04/21 起代理。",
+    "official": null,
+    "bulletin": {
+      "label": "2014 年高雄市市長選舉公報",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+    },
+    "discovery": {
+      "label": "中選會｜當選人公告",
+      "url": "https://web.cec.gov.tw/central/article/7537"
+    },
+    "campaign": {
+      "title": "2014 競選政見｜陳菊",
+      "summary": "已確認 10 項承諾的競選來源，實績依下方查核進度顯示。",
+      "sources": [
+        {
+          "label": "高雄市長交接紀錄｜中央社",
+          "url": "https://www.cna.com.tw/news/firstnews/201804200209.aspx"
+        },
+        {
+          "label": "競選白皮書發表資料｜中山大學轉載",
+          "url": "https://www.nsysu.edu.tw/p/404-1000-106336.php?Lang=zh-tw"
+        }
+      ],
+      "additionalPledges": [
+        {
+          "section": "防災與城市安全",
+          "title": "全面安檢具風險的產業設施，包含石化管線",
+          "promiseSource": {
+            "label": "2014 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "防災與城市安全",
+          "title": "建立因應複合災害的預防與救援系統",
+          "promiseSource": {
+            "label": "2014 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "產業轉型",
+          "title": "引進會展、郵輪、遊艇等產業",
+          "promiseSource": {
+            "label": "2014 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "產業轉型",
+          "title": "推動企業營運總部南遷",
+          "promiseSource": {
+            "label": "2014 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "交通",
+          "title": "整合公車、捷運、輕軌的智慧公共運輸",
+          "promiseSource": {
+            "label": "2014 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "宜居城市",
+          "title": "完成亞洲新灣區重點公共工程",
+          "promiseSource": {
+            "label": "2014 年高雄市市長選舉公報",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/103%E5%B9%B4/06%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+          }
+        },
+        {
+          "section": "競選施政白皮書",
+          "title": "推動亞洲新灣區二部曲",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.nsysu.edu.tw/p/404-1000-106336.php?Lang=zh-tw"
+          }
+        },
+        {
+          "section": "競選施政白皮書",
+          "title": "提升污水下水道接管率",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.nsysu.edu.tw/p/404-1000-106336.php?Lang=zh-tw"
+          }
+        },
+        {
+          "section": "競選施政白皮書",
+          "title": "推動臺 28 線觀光遊廊",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.nsysu.edu.tw/p/404-1000-106336.php?Lang=zh-tw"
+          }
+        },
+        {
+          "section": "競選施政白皮書",
+          "title": "推動北高雄大岡山生活副都心",
+          "promiseSource": {
+            "label": "競選發表或當年報導",
+            "url": "https://www.nsysu.edu.tw/p/404-1000-106336.php?Lang=zh-tw"
+          }
+        }
+      ]
+    },
+    "items": []
+  }
+]);
