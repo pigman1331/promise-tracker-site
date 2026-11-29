@@ -104,7 +104,7 @@
     byId("items").innerHTML=matches.map(item=>
       '<details class="item"><summary><span><span class="tag">'+safe(item.cat+"｜"+item.ps+(item.pre?"｜已先行實施":""))+
       '</span><span class="title">'+safe(item.title)+'</span></span><span class="status '+safe(item.s)+'">'+safe(statusInfo[item.s][0])+
-      '</span></summary><div class="body"><h3>競選承諾</h3><p>'+safe(item.promise)+'</p><h3>任內查得結果</h3><p>'+safe(item.result)+
+      '</span></summary><div class="body"><h3>競選承諾</h3><p>'+safe(item.promise)+'</p>'+ (item.promiseSrc?.length ? '<h3>競選承諾出處</h3><div class="sources">'+item.promiseSrc.map(source=>cite(source)).join("")+'</div>' : "") +'<h3>任內查得結果</h3><p>'+safe(item.result)+
       '</p><h3>反方檢驗與複查</h3><ul>'+item.con.map(c=>'<li>'+safe(c)+'</li>').join("")+'</ul><div class="sources">'+
       item.src.map(source=>cite(source)).join("")+'</div></div></details>'
     ).join("") || "<p>找不到符合條件的政見。</p>";
